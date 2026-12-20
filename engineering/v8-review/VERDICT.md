@@ -42,7 +42,7 @@ Fix: relieve the rear 3 mm of the pad by 0.5 mm. No other part changes.
 
 ### 2. The file-pull force is the real gate, not the detent (high confidence)
 
-With the middle assumptions the tray starts to move at a 1.15 N pull on a centred pink file (0.97 N at the outer end of the row) and the whole cabinet slides at about 1.32 N along the file axis at a counter friction of 0.25, or 0.87 N at 0.15. If files come out of the foam at around 1 N or more, no tuning of this spring fixes it, because a stronger hold just moves the failure to the cabinet sliding. The pocket coupon and a kitchen scale or luggage scale answer this. I would measure it before anything else.
+With the middle assumptions the tray starts to move at a 1.15 N pull on a centred pink file (0.97 N at the outer end of the row by V8's figure) and the whole cabinet slides at about 1.32 N along the file axis at a counter friction of 0.25, or 0.87 N at 0.15. If files come out of the foam at around 1 N or more, no tuning of this spring fixes it, because a stronger hold just moves the failure to the cabinet sliding. The pocket coupon and a kitchen scale or luggage scale answer this. I would measure it before anything else.
 
 ### 3. Load matters more than V8's table shows (medium confidence)
 
@@ -71,7 +71,7 @@ One caution: with the tray sitting 0.3 mm toward one cheek, that side's follower
 
 ### 6. What the test plate cannot tell us
 
-Gravity seating and the stall cases, pin sag under the real tray weight, bowing of the full-size cheeks, counter friction, cabinet sliding, and long-term creep beyond the proposed 24 hour dwell. It does establish sponge fit, file pull force, pilot hole size, whether the tracks and tips print, whether the tongues survive, and the release torque at both ends against 20 to 30 N.mm (closed) and 30 to 57 N.mm (open, spring only, no cabinet gravity).
+Gravity seating and the stall cases, pin sag under the real tray weight, bowing of the full-size cheeks, counter friction, cabinet sliding, and long-term creep beyond the proposed 24 hour dwell. It does establish sponge fit, file pull force, pilot hole size, whether the tracks and tips print, whether the tongues survive, and the release torque at both ends. Spring only, with no cabinet gravity, I expect about 9 to 17 N.mm leaving closed and 28 to 55 N.mm leaving open, which is 0.2 to 0.35 N and 0.55 to 1.1 N on a cord at the 50 mm hole.
 
 ## Before spending filament, in order of benefit against disruption
 
