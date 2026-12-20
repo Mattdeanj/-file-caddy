@@ -38,6 +38,7 @@ KNOB_A=A-24
 A_MAG=A-13.0; ZMAG=1.0
 T_OPEN_SKIN=1.0; D_OPEN_SKIN=2.9      # open pair ends up 4.0 mm apart
 T_CLOSE_SKIN=3.0; D_CLOSE_SKIN=3.8    # closing pair ends up 7.0 mm apart
+BASE_Y=(-17.0,33.0); BASE_SKIN=0.8
 SLOT_X=(-WR/2+1.3,-WR/2+7.7)            # both dock slots share one top height -> one pause
 def knob2d(): return box(-UP-8,KNOB_A-AP-9,-UP,KNOB_A-AP+9)
 def rotor2d(): return unary_union([body2d(),teeth2d()])
@@ -162,6 +163,9 @@ def build_dock():
     c=p0+n*(D_OPEN_SKIN+1.7); xs0,xs1=SLOT_X
     dock-=Manifold.cube([xs1-xs0,6.4,3.4],True).rotate([phi,0,0]).translate([(xs0+xs1)/2,c[0],c[1]])   # pad slot, disc on edge
     dock-=bx(xs0,xs1,XS+0.2+D_CLOSE_SKIN,XS+0.2+D_CLOSE_SKIN+3.4,ZT+ZMAG-3.2,ZT+ZMAG+3.2)               # hood-stop slot
+    for yb in BASE_Y:                                   # base magnets (grip a steel tray): disc flat to the floor, 0.8 skin
+        dock-=bx(xs0,xs1,yb-3.2,yb+3.2,-PH+BASE_SKIN,-PH+BASE_SKIN+3.4)          # left: sealed, same pause as the catch slots
+        dock-=bx(half-6.4,half+0.01,yb-3.2,yb+3.2,-PH+BASE_SKIN,-PH+BASE_SKIN+3.4) # right: open to the joint face, closed by the cheek
     for (y,z) in SCREWS:
         dock-=cylx(1.3,half-8.0,half+0.01,y,z,24); dock-=cylx(1.7,half-0.01,WD/2+2,y,z,24)
     return dock, caps
