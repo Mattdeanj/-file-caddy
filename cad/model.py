@@ -38,7 +38,7 @@ KNOB_A=A-24
 A_MAG=A-13.0; ZMAG=1.0
 T_OPEN_SKIN=1.0; D_OPEN_SKIN=2.9      # open pair ends up 4.0 mm apart
 T_CLOSE_SKIN=3.0; D_CLOSE_SKIN=3.8    # closing pair ends up 7.0 mm apart
-BASE_Y=(-17.0,33.0); BASE_SKIN=0.8
+BASE_Y=(); BASE_SKIN=0.8   # base magnets off (owner decision); set e.g. (-17.0,33.0) to restore
 SLOT_X=(-WR/2+1.3,-WR/2+7.7)            # both dock slots share one top height -> one pause
 def knob2d(): return box(-UP-8,KNOB_A-AP-9,-UP,KNOB_A-AP+9)
 def rotor2d(): return unary_union([body2d(),teeth2d()])

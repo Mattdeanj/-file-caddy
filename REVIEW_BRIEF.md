@@ -79,7 +79,7 @@ With the open catch at about 67 N.mm plus 20 N.mm of gravity, the rotary row tol
 
 Print-in procedure: the tray prints front face down and is paused at 4.4 mm and 47.4 mm, one magnet lying flat each time. The dock body prints left cheek down and is paused once at 11.2 mm for two magnets standing on edge in 6.4 x 6.4 x 3.4 mm slots. Flat cavities are 6.4 mm across and 3.4 mm deep. Layer height 0.2 mm.
 
-Base magnets (added at the owner's request so the cabinet grips a steel instrument tray): four more 6 x 3 mm discs lie flat 0.8 mm above the underside of the base, two near the left side sealed in at the same 11.2 mm pause, and two near the right side in slots open to the joint face that the screwed-on right cheek closes. By the image method the pull on thick mild steel is about 4 N per magnet; on thin sheet it will be less, and on aluminium or austenitic stainless it is zero. Total magnets: eight.
+Base magnets for gripping a steel tray were considered and dropped, because most users will set the cabinet on a plain counter where they do nothing. The slots remain in `model.py` behind `BASE_Y=()`.
 
 Known weaknesses of this calculation: it treats the magnets as ideal uniformly magnetised discs, ignores the lateral offset between magnets as the tray seats, and has an uncertainty we put at 20 to 30 percent. Sealed magnets cannot be shimmed afterwards.
 
@@ -121,7 +121,7 @@ Screws go through 3.4 mm clearance holes in the right cheek into 2.6 mm pilot ho
 
 1. Is the kinematic concept sound? Is there anything about a 130 degree mid-pivot roll-over that the collision sweep would not catch, such as files sagging in the foam, or a sponge shifting toward the hood when the tray is vertical?
 2. Check the magnet numbers independently. For two axially magnetised 6 mm x 3 mm N42 or N52 discs, coaxial, what attraction do you get at 3, 4 and 7 mm face-to-face? Are our 1.2 to 1.4 N and about 0.4 N reasonable?
-3. Given no feet and about 420 g, are the two catches well chosen? Are four 6 x 3 mm base magnets enough to matter on a steel tray? The owner has ruled out coin or shot ballast and rubber feet, so on a wooden counter the sliding threshold stays near 1 N; is there another way to improve that? Would you make the closed catch stronger, add a detent, or move the pivot so gravity holds it closed?
+3. Given no feet and about 420 g, are the two catches well chosen? The owner has ruled out coin or shot ballast and rubber feet, so on a wooden counter the sliding threshold stays near 1 N; is there another way to improve that? Would you make the closed catch stronger, add a detent, or move the pivot so gravity holds it closed?
 4. Is printing magnets into sealed cavities with 0.4 mm headroom and a 1.0 mm skin sensible on a Bambu A1? What would you change about the cavity size, the skin thickness, or the pause procedure?
 5. Are the chosen print orientations right? Where will supports be needed, and would a different split of the dock (for example a separate hood) print better?
 6. Are 8 mm printed stub axles in 8.6 mm sockets adequate, or should this be a metal pin through both cheeks?
