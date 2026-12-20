@@ -1,0 +1,21 @@
+y z angle 0 0 0 rigid overlap 0.0
+-1 nominal / wide 0.498 0.298
+1 nominal / wide 0.498 0.298
+y z angle 0 0 130 rigid overlap 0.0
+-1 nominal / wide 1.0466 0.8466
+1 nominal / wide 1.0466 0.8466
+y z angle -0.29 0 0.251 rigid overlap 0.0
+-1 nominal / wide 0.3985 0.1985
+1 nominal / wide 0.3985 0.1985
+y z angle 0 0.29 -0.162 rigid overlap 0.0018793332566494985
+-1 nominal / wide 0.4181 0.2181
+1 nominal / wide 0.4181 0.2181
+y z angle 0 -0.29 0.257 rigid overlap 0.0
+-1 nominal / wide 0.5937 0.3937
+1 nominal / wide 0.5937 0.3937
+coupon -2 rigid 38.94553070781139 with tips 39.109708340146796
+coupon 0 rigid 0.0 with tips 0.6561278002221518
+coupon 130 rigid 0.0 with tips 2.800024646502832
+coupon 133 rigid 32.008242619819136 with tips 32.664562405429805
+10-Tray support bounds [-77.262  -5.836   0.2  ] [77.263 28.692 15.4  ] min |X| 70.922
+02-Click support bounds [-105.833   -2.978    0.2  ] [-77.02   34.406  15.4  ] min |X| 77.02000000000001

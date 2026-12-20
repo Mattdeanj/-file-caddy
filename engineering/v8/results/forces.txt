@@ -1,0 +1,80 @@
+Row arms rotary to pink [-35.85 -14.35   7.15  28.65  50.15]
+CG reversal, W 4.9663067876825515 8.41325440631553 30.55316519591195 4.418479449167785
+gravity, CG, arms [-12.6802  24.6061] [18.5072 10.0684] 55.3 75.94626571471406
+slide, tip, lift, press 1.1046198622919463 2.090882323137772 1.7198497653163567 4.86329817005981
+slide axial pull, push 1.3240100160702415 2.44776731110053
+E mu k 2400 0.2 0.5989500000000002
+gap bearing kScale CGshift 1 0 1 0 peaks deg, Nmm, forces (open close pink-start pink-release rotary-release) [  1.6    127.95    20.0695  52.5131   0.3632   0.6841   0.8893   1.0471
+   1.4648]
+24 peak deficit Nmm, angle, required initial KE mJ, net work required mJ [-2.8468 24.      0.     -2.5595]
+98 peak deficit Nmm, angle, required initial KE mJ, net work required mJ [-13.7006 122.2      0.     -11.28  ]
+gap bearing kScale CGshift 1 2 1 0 peaks deg, Nmm, forces (open close pink-start pink-release rotary-release) [  1.6    127.95    22.0695  54.5131   0.3994   0.7101   0.9292   1.087
+   1.5206]
+24 peak deficit Nmm, angle, required initial KE mJ, net work required mJ [-0.8468 24.      0.     -1.7218]
+98 peak deficit Nmm, angle, required initial KE mJ, net work required mJ [-11.7006 122.2      0.     -10.1629]
+gap bearing kScale CGshift 0.6 2 1 0 peaks deg, Nmm, forces (open close pink-start pink-release rotary-release) [  1.6    127.95    24.4384  58.381    0.4423   0.7605   1.0053   1.1641
+   1.6285]
+24 peak deficit Nmm, angle, required initial KE mJ, net work required mJ [-0.1892 23.9     0.     -1.3098]
+98 peak deficit Nmm, angle, required initial KE mJ, net work required mJ [-10.1369 122.2      0.      -9.5101]
+gap bearing kScale CGshift 1.4 2 1 0 peaks deg, Nmm, forces (open close pink-start pink-release rotary-release) [  1.6    127.95    19.7006  50.6452   0.3566   0.6597   0.853    1.0099
+   1.4127]
+24 peak deficit Nmm, angle, required initial KE mJ, net work required mJ [-0.8468 24.      0.     -2.0486]
+98 peak deficit Nmm, angle, required initial KE mJ, net work required mJ [-13.2642 122.2      0.     -10.7576]
+gap bearing kScale CGshift 1 2 0.75 0 peaks deg, Nmm, forces (open close pink-start pink-release rotary-release) [  1.6    127.95    20.071   47.569    0.3633   0.6197   0.8295   0.9485
+   1.3269]
+24 peak deficit Nmm, angle, required initial KE mJ, net work required mJ [-0.8468 24.      0.     -1.907 ]
+98 peak deficit Nmm, angle, required initial KE mJ, net work required mJ [-14.5089 122.2      0.     -10.7583]
+gap bearing kScale CGshift 1 2 1 1.236 peaks deg, Nmm, forces (open close pink-start pink-release rotary-release) [  1.6    127.95    25.2241  56.4538   0.4565   0.7354   0.9696   1.1257
+   1.5747]
+24 peak deficit Nmm, angle, required initial KE mJ, net work required mJ [-3.7298 24.      0.     -3.0054]
+98 peak deficit Nmm, angle, required initial KE mJ, net work required mJ [-13.3822 122.2      0.     -10.8706]
+E mu k 3000 0.3 0.7486875000000002
+gap bearing kScale CGshift 1 0 1 0 peaks deg, Nmm, forces (open close pink-start pink-release rotary-release) [  1.6    127.95    24.1757  67.0523   0.4376   0.8735   1.0975   1.337
+   1.8704]
+24 peak deficit Nmm, angle, required initial KE mJ, net work required mJ [-2.2505  7.3     0.     -1.9966]
+98 peak deficit Nmm, angle, required initial KE mJ, net work required mJ [ -7.4242 122.2      0.      -9.5748]
+gap bearing kScale CGshift 1 2 1 0 peaks deg, Nmm, forces (open close pink-start pink-release rotary-release) [  1.6    127.95    26.1757  69.0523   0.4738   0.8995   1.1374   1.3769
+   1.9261]
+24 peak deficit Nmm, angle, required initial KE mJ, net work required mJ [-0.2505  7.3     0.     -1.1589]
+98 peak deficit Nmm, angle, required initial KE mJ, net work required mJ [ -5.4242 122.2      0.      -8.4578]
+gap bearing kScale CGshift 0.6 2 1 0 peaks deg, Nmm, forces (open close pink-start pink-release rotary-release) [  1.6    127.95    29.7614  74.9447   0.5387   0.9763   1.2533   1.4944
+   2.0905]
+24 peak deficit Nmm, angle, required initial KE mJ, net work required mJ [ 1.9059  7.3     0.2934 -0.4659]
+98 peak deficit Nmm, angle, required initial KE mJ, net work required mJ [ -2.9869 122.2      0.      -7.3831]
+gap bearing kScale CGshift 1.4 2 1 0 peaks deg, Nmm, forces (open close pink-start pink-release rotary-release) [  1.6    127.95    22.59    63.1598   0.4089   0.8227   1.0214   1.2594
+   1.7618]
+24 peak deficit Nmm, angle, required initial KE mJ, net work required mJ [-0.8468 24.      0.     -1.7165]
+98 peak deficit Nmm, angle, required initial KE mJ, net work required mJ [ -7.8397 122.55     0.      -9.4417]
+gap bearing kScale CGshift 1 2 0.75 0 peaks deg, Nmm, forces (open close pink-start pink-release rotary-release) [  1.6    127.95    23.1506  58.4734   0.419    0.7617   0.9857   1.166
+   1.6311]
+24 peak deficit Nmm, angle, required initial KE mJ, net work required mJ [-0.8468 24.      0.     -1.4848]
+98 peak deficit Nmm, angle, required initial KE mJ, net work required mJ [ -9.8017 122.2      0.      -9.4794]
+gap bearing kScale CGshift 1 2 1 1.236 peaks deg, Nmm, forces (open close pink-start pink-release rotary-release) [  1.6    127.95    29.3303  70.993    0.5309   0.9248   1.1778   1.4156
+   1.9803]
+24 peak deficit Nmm, angle, required initial KE mJ, net work required mJ [-3.3807  7.3     0.     -2.4424]
+98 peak deficit Nmm, angle, required initial KE mJ, net work required mJ [ -7.1058 122.2      0.      -9.1654]
+E mu k 3500 0.35 0.8734687500000002
+gap bearing kScale CGshift 1 0 1 0 peaks deg, Nmm, forces (open close pink-start pink-release rotary-release) [  1.6    127.95    27.53    79.3189   0.4983   1.0332   1.2729   1.5816
+   2.2125]
+24 peak deficit Nmm, angle, required initial KE mJ, net work required mJ [-0.0137  7.3     0.     -1.5562]
+98 peak deficit Nmm, angle, required initial KE mJ, net work required mJ [ -2.3907 122.2      0.      -8.2333]
+gap bearing kScale CGshift 1 2 1 0 peaks deg, Nmm, forces (open close pink-start pink-release rotary-release) [  1.6    127.95    29.53    81.3189   0.5345   1.0593   1.3128   1.6215
+   2.2683]
+24 peak deficit Nmm, angle, required initial KE mJ, net work required mJ [ 1.9863  7.3     0.     -0.7184]
+98 peak deficit Nmm, angle, required initial KE mJ, net work required mJ [ -0.3907 122.2      0.      -7.1162]
+gap bearing kScale CGshift 0.6 2 1 0 peaks deg, Nmm, forces (open close pink-start pink-release rotary-release) [  1.6    127.95    34.1098  88.9195   0.6174   1.1583   1.4623   1.7731
+   2.4803]
+24 peak deficit Nmm, angle, required initial KE mJ, net work required mJ [4.7776 7.3    0.7844 0.1959]
+98 peak deficit Nmm, angle, required initial KE mJ, net work required mJ [  2.7471 122.2      0.      -5.7072]
+gap bearing kScale CGshift 1.4 2 1 0 peaks deg, Nmm, forces (open close pink-start pink-release rotary-release) [  1.6    127.95    24.9503  73.7183   0.4516   0.9603   1.1634   1.47
+   2.0563]
+24 peak deficit Nmm, angle, required initial KE mJ, net work required mJ [-0.8049  7.3     0.     -1.4575]
+98 peak deficit Nmm, angle, required initial KE mJ, net work required mJ [ -3.4903 122.55     0.      -8.4084]
+gap bearing kScale CGshift 1 2 0.75 0 peaks deg, Nmm, forces (open close pink-start pink-release rotary-release) [  1.6    127.95    25.6664  67.6734   0.4645   0.8815   1.1172   1.3494
+   1.8877]
+24 peak deficit Nmm, angle, required initial KE mJ, net work required mJ [-0.4723  7.3     0.     -1.1545]
+98 peak deficit Nmm, angle, required initial KE mJ, net work required mJ [ -6.0266 122.2      0.      -8.4733]
+gap bearing kScale CGshift 1 2 1 1.236 peaks deg, Nmm, forces (open close pink-start pink-release rotary-release) [  1.6    127.95    32.6846  83.2596   0.5916   1.0846   1.3533   1.6602
+   2.3224]
+24 peak deficit Nmm, angle, required initial KE mJ, net work required mJ [-1.1439  7.3     0.     -2.002 ]
+98 peak deficit Nmm, angle, required initial KE mJ, net work required mJ [ -2.0724 122.2      0.      -7.8239]

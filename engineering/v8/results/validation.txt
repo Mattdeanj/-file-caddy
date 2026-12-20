@@ -1,0 +1,46 @@
+tray symmetric difference mm3 0.0
+dock symmetric difference mm3 0.0
+cheek symmetric difference mm3 0.0
+hub symmetric difference mm3 2e-05
+left symmetric difference mm3 0.0
+right symmetric difference mm3 0.0
+half spacing 73
+stops [ -0.16040039 130.1159668 ]
+angle 0.0 solid deflections [0.498 0.498] surface 0.4981
+angle 2.0 solid deflections [0.7118 0.7118] surface 0.7119
+angle 60.0 solid deflections [-0.4 -0.4] surface -0.4
+angle 128.0 solid deflections [1.4274 1.4274] surface 1.4275
+angle 130.0 solid deflections [1.0466 1.0466] surface 1.0468
+axis angle 0 stops [8.230000e-02 1.299216e+02] wide per side [0.4327 0.6408]
+axis angle 15 stops [7.350000e-02 1.299968e+02] wide per side [0.4098 0.6579]
+axis angle 30 stops [4.690000e-02 1.300671e+02] wide per side [0.3796 0.6898]
+axis angle 45 stops [4.600000e-03 1.301404e+02] wide per side [0.3423 0.7321]
+axis angle 60 stops [-4.420000e-02  1.302117e+02] wide per side [0.3003 0.776 ]
+axis angle 75 stops [-1.006000e-01  1.302769e+02] wide per side [0.2574 0.8285]
+axis angle 90 stops [ -0.1611 130.3308] wide per side [0.2183 0.8763]
+axis angle 105 stops [ -0.2217 130.3701] wide per side [0.1808 0.9249]
+axis angle 120 stops [ -0.2778 130.3921] wide per side [0.1499 0.9628]
+axis angle 135 stops [ -0.3206 130.3955] wide per side [0.1291 0.998 ]
+axis angle 150 stops [-1.204000e-01  1.303796e+02] wide per side [0.1432 1.0173]
+axis angle 165 stops [7.320000e-02 1.303237e+02] wide per side [0.1689 1.0279]
+axis angle 180 stops [  0.2505 130.1804] wide per side [0.1986 1.0384]
+axis angle 195 stops [  0.3884 130.0396] wide per side [0.2351 1.0342]
+axis angle 210 stops [  0.4768 129.907 ] wide per side [0.2744 1.0161]
+axis angle 225 stops [  0.5085 129.7952] wide per side [0.3105 0.9816]
+axis angle 240 stops [  0.4807 129.7141] wide per side [0.3447 0.9327]
+axis angle 255 stops [  0.3943 129.6687] wide per side [0.3732 0.8773]
+axis angle 270 stops [  0.2559 129.6624] wide per side [0.3938 0.8173]
+axis angle 285 stops [7.520000e-02 1.296948e+02] wide per side [0.4034 0.7522]
+axis angle 300 stops [-4.390000e-02  1.297644e+02] wide per side [0.4132 0.6968]
+axis angle 315 stops [4.600e-03 1.298e+02] wide per side [0.4356 0.6571]
+axis angle 330 stops [4.690000e-02 1.298196e+02] wide per side [0.4465 0.6403]
+axis angle 345 stops [7.320000e-02 1.298613e+02] wide per side [0.4457 0.6347]
+worst sampled wide 0.29 radial offsets [0.12911416 0.63470704]
+half spacing 9.5
+stops [ -0.15478516 130.11230469]
+angle 0.0 solid deflections [0.498 0.498] surface 0.4981
+angle 2.0 solid deflections [0.7118 0.7118] surface 0.7119
+angle 60.0 solid deflections [-0.4 -0.4] surface -0.4
+angle 128.0 solid deflections [1.4274 1.4274] surface 1.4275
+angle 130.0 solid deflections [1.0466 1.0466] surface 1.0468
+PASS
