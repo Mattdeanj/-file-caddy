@@ -1,0 +1,20 @@
+Static dock/plate overlap mm3 0.0
+Pivot height 64.1735223280134 mm. Housing 152.0 108.48331296961071 144.3569830690182
+Rotor volume cc 283.71242487705973
+Rigid overlap mm3 0.0 at 0.0 deg
+Rotor gap 0.1199 at 130.0 deg
+Expanded handle envelope gap 2.0216 at 17.5 deg
+Counter gap 5.1 at 130.0 deg
+Depth with handle bounds 148.2659 at 128.5 deg
+Stop gaps 0.19999808331609614 0.11985379722362738
+Centered plate rigid overlap incl. unloaded bump, expected during travel 0 0.15010624153926844
+Centered plate rigid overlap incl. unloaded bump, expected during travel 65 7.465246327091671
+Centered plate rigid overlap incl. unloaded bump, expected during travel 130 0.462592892542172
+20 mm handle, row rotary offset -4 closed clearance 5.349998292283594
+20 mm handle, row pink offset 6 closed clearance 4.312015743215329
+Light 0 biased endpoint overlap 0.0
+Light 130 biased endpoint overlap 0.0
+Medium 0 biased endpoint overlap 0.0
+Medium 130 biased endpoint overlap 0.0
+Firm 0 biased endpoint overlap 0.0
+Firm 130 biased endpoint overlap 0.0

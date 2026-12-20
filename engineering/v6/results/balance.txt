@@ -1,0 +1,21 @@
+01-Pocket g incl brim 29.49 time 1h 43m 10s part g 29.35 max overhang perimeter segment (mm,Z) (0.0, 0.0)
+02-Click g incl brim 21.43 time 1h 22m 26s part g 21.03 max overhang perimeter segment (mm,Z) (0.76, 27.8)
+10-Tray g incl brim 227.26 time 11h 50m 32s part g 226.9 max overhang perimeter segment (mm,Z) (6.2, 31.0)
+11-Dock g incl brim 181.97 time 8h 59m 33s part g 181.63 max overhang perimeter segment (mm,Z) (0.0, 0.0)
+12-Cheek-Firm g incl brim 27.24 time 1h 28m 44s part g 26.92 max overhang perimeter segment (mm,Z) (0.0, 0.0)
+12-Cheek-Light g incl brim 27.24 time 1h 28m 37s part g 26.92 max overhang perimeter segment (mm,Z) (0.0, 0.0)
+12-Cheek-Medium g incl brim 27.24 time 1h 28m 39s part g 26.92 max overhang perimeter segment (mm,Z) (0.0, 0.0)
+Tray loaded CG [ 0.99020484 11.87072926] dock y 31.25264653910443 total weight 4.566093714189544
+0 gravity opening torque Nmm -2.5 CG y 14.55
+open tip, slide 2.0172745242014467 1.141523428547386
+60 gravity opening torque Nmm 24.66 CG y 8.6
+90 gravity opening torque Nmm 29.92 CG y 7.45
+130 gravity opening torque Nmm 24.52 CG y 8.63
+vertical lip lift tip N 1.7960423461203585
+axial pull slide N 1.3682430531709273
+height/gap 1.6 1.0 spring torque, lip lift, pink pull, rotary push 43.04 0.99 1.25 2.12
+height/gap 1.6 0.5 spring torque, lip lift, pink pull, rotary push 78.91 1.52 1.91 3.25
+height/gap 1.8 1.0 spring torque, lip lift, pink pull, rotary push 57.39 1.2 1.51 2.57
+height/gap 1.8 0.5 spring torque, lip lift, pink pull, rotary push 93.26 1.73 2.18 3.7
+height/gap 2.0 1.0 spring torque, lip lift, pink pull, rotary push 71.74 1.41 1.78 3.02
+height/gap 2.0 0.5 spring torque, lip lift, pink pull, rotary push 107.61 1.94 2.44 4.15
