@@ -36,7 +36,7 @@ Unchanged from V7/V8: pivot 19 mm behind the front face and 48 mm from the tray 
 
 - `SHA256SUMS`: five files. `verify.py`: every part watertight, one body, identical to rebuilt CAD (0.0000 mm3 difference).
 - Size 152.0 W x 109.9 D x 136.3 H mm closed, 156 mm deep while swinging.
-- Rigid sweep 0.5 to 129 degrees in 0.5 degree steps, for the tray hanging on its pins, centred, shifted 0.5 mm either way along the axle, and pushed to the limit of the bearing play in seven directions: **0.0000 mm3 overlap in all 23 cases.** Handle envelope to hood 1.58 to 2.12 mm. Counter gap at least 5.5 mm.
+- Rigid sweep 0.5 to 129 degrees in 0.5 degree steps, for the tray hanging on its pins, centred, shifted 0.5 mm either way along the axle, and pushed to the limit of the bearing play in the listed directions: **0.0000 mm3 overlap in all 18 cases.** Handle envelope to hood 1.58 to 2.12 mm. Counter gap at least 5.5 mm.
 - Hard stops at -0.16 and 130.08 degrees.
 - Follower deflection per side, Standard: 0.42 closed, 0.79 crest at 3.75 degrees, clear from 24 to 99 degrees, 1.49 crest at 124.75 degrees, 1.08 open. Left and right identical. Light: 0.22 / 0.59 / 1.29 / 0.88. Firm: 0.57 / 0.94 / 1.64 / 1.23.
 - Preload stays positive at both stops in every bearing-play case, and with both followers printed 0.3 mm short (0.10 closed, 0.77 open). One spring can unload if the tray sits against a cheek and the followers are short; the other then carries it.

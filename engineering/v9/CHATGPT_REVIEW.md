@@ -8,7 +8,7 @@ Start with `README.md`, then `model.py` (search for V9 comments), then `results/
 
 Please check, by your own rebuild rather than my text files:
 
-1. **Hashes and geometry.** `results/SHA256SUMS`; each 3MF watertight, one body, equal to CAD; rigid sweep with the tray on its real pins (pins are 0.25 mm above the design axis, sockets 8.6 on 8.0) including axial shift and bearing play. I claim zero overlap between the stops in 23 cases.
+1. **Hashes and geometry.** `results/SHA256SUMS`; each 3MF watertight, one body, equal to CAD; rigid sweep with the tray on its real pins (pins are 0.25 mm above the design axis, sockets 8.6 on 8.0) including axial shift and bearing play. I claim zero overlap between the stops in 18 cases.
 2. **The moved cam track.** Follower now at 335 degrees, tongue running rearward behind the axle with a 2.4 mm web. Does the track, the tongue slot or the web weaken the tray wall, the cheek or the axle root? Does the track break out of any surface or meet the handhold, pockets or lips? Is the claim true that both exit ramps now lie across the print layers in the tray's print orientation?
 3. **`layered.py`.** Is rebuilding the side wall from flat layers a fair stand-in for a print? I get 0.034 mm worst deviation at 0.20 mm layers.
 4. **Raised axles.** Is 0.25 mm the right correction, and does it hold at both stops, given that the load direction on the pins changes as the tray turns and the springs push sideways, not down?
