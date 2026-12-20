@@ -1,0 +1,37 @@
+00-Both-Tests watertight True bodies 5 extents [200.   109.25  50.4 ] vol cc 89.46
+01-Pocket watertight True bodies 1 extents [69.5 23.5 50.4] vol cc 30.47
+02-Click watertight True bodies 4 extents [200.  77.  41.] vol cc 58.99
+10-Tray watertight True bodies 1 extents [145.  127.3  50.4] vol cc 291.14
+11-Dock watertight True bodies 1 extents [136.35 109.89 148.99] vol cc 201.82
+12-Cheek-Standard watertight True bodies 1 extents [134.75  92.95  10.  ] vol cc 24.07
+10-Tray: file vs my rebuild of the CAD, symmetric difference 0.0661 mm3
+11-Dock: file vs my rebuild of the CAD, symmetric difference 0.0000 mm3
+12-Cheek-Standard: file vs my rebuild of the CAD, symmetric difference 0.0000 mm3
+closed: tray-to-dock min gap 0.12
+offset axial +0.0 y +0.00 z +0.00: max rigid overlap 0.0000 mm3 at None, min handle-envelope gap 2.01
+offset axial -0.5 y +0.00 z +0.00: max rigid overlap 0.0000 mm3 at None, min handle-envelope gap 2.00
+offset axial +0.5 y +0.00 z +0.00: max rigid overlap 0.0000 mm3 at None, min handle-envelope gap 2.00
+offset axial +0.0 y +0.29 z +0.00: max rigid overlap 103.3014 mm3 at 130.0, min handle-envelope gap 1.73
+offset axial +0.0 y -0.29 z +0.00: max rigid overlap 21.7032 mm3 at 0.0, min handle-envelope gap 2.10
+offset axial +0.0 y +0.00 z +0.29: max rigid overlap 0.0000 mm3 at None, min handle-envelope gap 1.81
+offset axial +0.0 y +0.00 z -0.29: max rigid overlap 208.2134 mm3 at 130.0, min handle-envelope gap 1.81
+offset axial +0.5 y +0.20 z +0.20: max rigid overlap 0.1701 mm3 at 0.0, min handle-envelope gap 1.80
+offset axial -0.5 y -0.20 z +0.20: max rigid overlap 0.1701 mm3 at 112.5, min handle-envelope gap 1.98
+offset axial +0.5 y +0.20 z -0.20: max rigid overlap 274.9018 mm3 at 130.0, min handle-envelope gap 1.72
+cabinet stop angles (centred): closed -0.161 open 130.116
+follower deflection per side: at closed 0.495, closed crest 0.733 at 3.75 deg, clear from 22.00 to 98.50 deg, open crest 1.487 at 124.00 deg, at open 1.043; L/R max diff 0.0000
+preload at the stops under combined errors (mm, left/right). wide = each follower 0.2 short (total side clearance 1.4):
+  centred                      closed rests at   0.00 deg: 0.495/0.495  wide 0.295/0.295 | open rests at 130.00: 1.043/1.043  wide 0.843/0.843
+  tray 0.3 toward right cheek  closed rests at   0.00 deg: 0.195/0.795  wide 0.000/0.595 | open rests at 130.00: 0.743/1.343  wide 0.543/1.143
+  tray hard right 0.5          closed rests at   0.00 deg: 0.000/0.995  wide 0.000/0.795 | open rests at 130.00: 0.543/1.543  wide 0.343/1.343
+  pin 0.29 forward             closed rests at   0.30 deg: 0.401/0.401  wide 0.201/0.201 | open rests at 130.00: 1.271/1.271  wide 1.071/1.071
+  pin 0.29 back                closed rests at   0.10 deg: 0.632/0.632  wide 0.432/0.432 | open rests at 129.90: 0.841/0.841  wide 0.641/0.641
+  pin 0.29 up                  closed rests at   0.00 deg: 0.433/0.433  wide 0.233/0.233 | open rests at 130.00: 1.136/1.136  wide 0.936/0.936
+  pin 0.29 down                closed rests at   0.30 deg: 0.595/0.595  wide 0.395/0.395 | open rests at 129.65: 1.016/1.016  wide 0.816/0.816
+  0.3 right + 0.29 forward     closed rests at   0.30 deg: 0.101/0.701  wide 0.000/0.501 | open rests at 128.00: 1.187/1.787  wide 0.987/1.587
+  0.3 right + 0.29 up          closed rests at   2.00 deg: 0.354/0.954  wide 0.154/0.754 | open rests at 128.00: 1.187/1.787  wide 0.987/1.587
+click plate bodies 4 [[30.0, 10.0, 10.0], [49.0, 57.5, 8.0], [79.0, 57.5, 22.0], [18.0, 77.0, 41.0]]
+coupon stop angles: closed -0.155 open 130.113
+coupon rigid overlap in travel 0.0
+coupon follower deflection at 0 and 130: 0.495 1.043
+cord hole radius from pivot 50.0
