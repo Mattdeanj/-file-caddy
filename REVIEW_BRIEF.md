@@ -121,7 +121,7 @@ Screws go through 3.4 mm clearance holes in the right cheek into 2.6 mm pilot ho
 
 1. Is the kinematic concept sound? Is there anything about a 130 degree mid-pivot roll-over that the collision sweep would not catch, such as files sagging in the foam, or a sponge shifting toward the hood when the tray is vertical?
 2. Check the magnet numbers independently. For two axially magnetised 6 mm x 3 mm N42 or N52 discs, coaxial, what attraction do you get at 3, 4 and 7 mm face-to-face? Are our 1.2 to 1.4 N and about 0.4 N reasonable?
-3. Given no feet and about 420 g, are the two catches well chosen? Are four 6 x 3 mm base magnets enough to matter on a steel tray, and is a ballast bore in the base (for example a 19.5 mm tube of coins under the hood, about 230 g) worth adding? Would you make the closed catch stronger, add a detent, or move the pivot so gravity holds it closed?
+3. Given no feet and about 420 g, are the two catches well chosen? Are four 6 x 3 mm base magnets enough to matter on a steel tray? The owner has ruled out coin or shot ballast and rubber feet, so on a wooden counter the sliding threshold stays near 1 N; is there another way to improve that? Would you make the closed catch stronger, add a detent, or move the pivot so gravity holds it closed?
 4. Is printing magnets into sealed cavities with 0.4 mm headroom and a 1.0 mm skin sensible on a Bambu A1? What would you change about the cavity size, the skin thickness, or the pause procedure?
 5. Are the chosen print orientations right? Where will supports be needed, and would a different split of the dock (for example a separate hood) print better?
 6. Are 8 mm printed stub axles in 8.6 mm sockets adequate, or should this be a metal pin through both cheeks?
