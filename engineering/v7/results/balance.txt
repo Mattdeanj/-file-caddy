@@ -1,0 +1,23 @@
+10-Tray support zone if enabled (bed x,y,z min/max): (array([-77.3,  -8.7,   0.2]), array([77.3, 28.7, 15.4]))
+11-Dock support zone if enabled (bed x,y,z min/max): None
+12-Cheek-Standard support zone if enabled (bed x,y,z min/max): None
+02-Click support zone if enabled (bed x,y,z min/max): (array([-88.7,  -3. ,   0.2]), array([-62.7,  34.4,  15.4]))
+tray 227.3 g + 30 g contents, dock 163.8 g, cheek 26.4 g, total weight 4.39 N
+loaded tray CG about pivot (closed): y 4.72 (+ = toward the hood), z 7.91; gravity reverses at 30.8 deg; dock+cheek CG y 37.0; base contact y -35.0 .. 64.9
+    0.0 deg: gravity torque  -11.9 N.mm (+ = opening), whole-unit CG y 18.5
+    2.5 deg: gravity torque  -11.0 N.mm (+ = opening), whole-unit CG y 18.3
+    5.0 deg: gravity torque  -10.1 N.mm (+ = opening), whole-unit CG y 18.1
+   10.0 deg: gravity torque   -8.3 N.mm (+ = opening), whole-unit CG y 17.6
+   20.0 deg: gravity torque   -4.4 N.mm (+ = opening), whole-unit CG y 16.7
+   30.0 deg: gravity torque   -0.3 N.mm (+ = opening), whole-unit CG y 15.8
+   60.0 deg: gravity torque  +11.3 N.mm (+ = opening), whole-unit CG y 13.2
+   90.0 deg: gravity torque  +20.0 N.mm (+ = opening), whole-unit CG y 11.2
+  110.0 deg: gravity torque  +22.8 N.mm (+ = opening), whole-unit CG y 10.5
+  120.0 deg: gravity torque  +23.3 N.mm (+ = opening), whole-unit CG y 10.4
+  125.0 deg: gravity torque  +23.2 N.mm (+ = opening), whole-unit CG y 10.5
+  130.0 deg: gravity torque  +23.0 N.mm (+ = opening), whole-unit CG y 10.5
+opening grip (top pocket) radius 55.3 mm at height 113 mm; closing lip at y -72.5, z 36.4 above counter, horizontal arm 72.5, radius 75.6
+limits: slide 1.10 N (counter friction 0.25); forward tip from a horizontal pull at the pocket 2.08 N; front lifts from a vertical pull on the lip 1.74 N; downward press on the lip tips at 5.33 N
+E 2400 mu 0.2: open it: 23.2 N.mm = 0.42 N at the pocket | close it: 52.1 N.mm = 0.72 N vertical lift on the lip | pink-row pull before the tray starts to move 0.77 N, before it lets go 0.96 N | rotary push before it lets go 1.63 N | extra push needed to seat: closed 0.0, open 0.0 N.mm
+E 3000 mu 0.3: open it: 29.7 N.mm = 0.54 N at the pocket | close it: 67.2 N.mm = 0.93 N vertical lift on the lip | pink-row pull before the tray starts to move 0.96 N, before it lets go 1.24 N | rotary push before it lets go 2.11 N | extra push needed to seat: closed 0.0, open 0.0 N.mm
+E 3500 mu 0.35: open it: 35.2 N.mm = 0.64 N at the pocket | close it: 79.9 N.mm = 1.10 N vertical lift on the lip | pink-row pull before the tray starts to move 1.11 N, before it lets go 1.48 N | rotary push before it lets go 2.51 N | extra push needed to seat: closed 0.9, open 0.0 N.mm

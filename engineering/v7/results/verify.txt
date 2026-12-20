@@ -1,0 +1,31 @@
+10-Tray: file vs rebuilt CAD symmetric difference 0.000 mm3
+11-Dock: file vs rebuilt CAD symmetric difference 0.000 mm3
+12-Cheek-Standard: file vs rebuilt CAD symmetric difference 0.000 mm3
+12-Cheek-Light: file vs rebuilt CAD symmetric difference 0.000 mm3
+dock^cheek overlap 0.0
+pivot height 57.77; housing W 152.0 x D 109.9 x H 136.3
+axial -0.5: max rigid overlap 0.0000 mm3, min rotor gap 0.000, min handle-envelope gap 2.005, min counter gap 5.10, max depth in swing 154.8
+axial +0.0: max rigid overlap 0.0000 mm3, min rotor gap 0.120, min handle-envelope gap 2.005, min counter gap 5.10, max depth in swing 154.8
+axial +0.5: max rigid overlap 0.0262 mm3, min rotor gap 0.000, min handle-envelope gap 2.005, min counter gap 5.10, max depth in swing 154.8
+overtravel -0.5 deg overlap 50.8 mm3 (stops are hard)
+overtravel 130.4 deg overlap 431.7 mm3 (stops are hard)
+max |right-left| profile difference 0.0 | max |mesh-designed| where engaged 0.036
+free play at stops (deg): closed 0.0  open 0.0 | deflection at stops 0.277 0.975 | crest closed 0.788 at 4.5 deg; crest open 1.484 at 124.0 deg
+running clear (deflection 0) from 24.0 to 98.5 deg
+Standard cheek, nominal width
+   E 2400 mu 0.20 k 0.60 N/mm/side | crest force closed 0.94 N open 1.78 N | detent torque to leave closed 12.8, to leave open 28.8 N.mm | torque to enter closed 5.3, to enter open 11.4 | preload at stops 0.33 / 1.17 N
+   E 3000 mu 0.30 k 0.75 N/mm/side | crest force closed 1.18 N open 2.22 N | detent torque to leave closed 19.4, to leave open 44.0 N.mm | torque to enter closed 8.4, to enter open 17.8 | preload at stops 0.41 / 1.46 N
+   E 3500 mu 0.35 k 0.87 N/mm/side | crest force closed 1.38 N open 2.59 N | detent torque to leave closed 24.9, to leave open 56.7 N.mm | torque to enter closed 10.9, to enter open 23.0 | preload at stops 0.48 / 1.70 N
+total side clearance +0.4 mm
+   E 2400 mu 0.20 k 0.60 N/mm/side | crest force closed 0.70 N open 1.54 N | detent torque to leave closed 9.6, to leave open 25.0 N.mm | torque to enter closed 3.9, to enter open 9.9 | preload at stops 0.09 / 0.93 N
+   E 3000 mu 0.30 k 0.75 N/mm/side | crest force closed 0.88 N open 1.92 N | detent torque to leave closed 14.5, to leave open 38.0 N.mm | torque to enter closed 6.3, to enter open 15.4 | preload at stops 0.11 / 1.16 N
+   E 3500 mu 0.35 k 0.87 N/mm/side | crest force closed 1.03 N open 2.24 N | detent torque to leave closed 18.6, to leave open 49.1 N.mm | torque to enter closed 8.1, to enter open 19.9 | preload at stops 0.13 / 1.35 N
+total side clearance -0.4 mm
+   E 2400 mu 0.20 k 0.60 N/mm/side | crest force closed 1.18 N open 2.02 N | detent torque to leave closed 16.1, to leave open 32.7 N.mm | torque to enter closed 6.6, to enter open 13.0 | preload at stops 0.57 / 1.41 N
+   E 3000 mu 0.30 k 0.75 N/mm/side | crest force closed 1.48 N open 2.52 N | detent torque to leave closed 24.3, to leave open 49.9 N.mm | torque to enter closed 10.5, to enter open 20.2 | preload at stops 0.71 / 1.76 N
+   E 3500 mu 0.35 k 0.87 N/mm/side | crest force closed 1.73 N open 2.94 N | detent torque to leave closed 31.2, to leave open 64.4 N.mm | torque to enter closed 13.6, to enter open 26.1 | preload at stops 0.83 / 2.05 N
+Light right cheek (left unchanged; tray re-centres 0.2 mm)
+   E 2400 mu 0.20 k 0.60 N/mm/side | crest force closed 0.70 N open 1.54 N | detent torque to leave closed 9.6, to leave open 25.0 N.mm | torque to enter closed 3.9, to enter open 9.9 | preload at stops 0.09 / 0.93 N
+   E 3000 mu 0.30 k 0.75 N/mm/side | crest force closed 0.88 N open 1.92 N | detent torque to leave closed 14.5, to leave open 38.0 N.mm | torque to enter closed 6.3, to enter open 15.4 | preload at stops 0.11 / 1.16 N
+   E 3500 mu 0.35 k 0.87 N/mm/side | crest force closed 1.03 N open 2.24 N | detent torque to leave closed 18.6, to leave open 49.1 N.mm | torque to enter closed 8.1, to enter open 19.9 | preload at stops 0.13 / 1.35 N
+tray forced hard against one cheek: max deflection 1.98 mm; outer-fibre strain 0.41% ; nominal crest strain 0.31% ; at rest 0.057%
