@@ -1,0 +1,28 @@
+01-Pocket.3mf True 1 [69.5 23.5 50.4] 30467.172
+02-Click.3mf True 4 [170.  77.  41.] 57273.63
+10-Tray.3mf True 1 [145.  121.8  50.4] 284464.786
+11-Dock.3mf True 1 [136.35  109.886 148.99 ] 201815.118
+12-Cheek-Light.3mf True 1 [134.745  92.954  10.   ] 24061.004
+12-Cheek-Standard.3mf True 1 [134.745  92.954  10.   ] 24067.219
+mini 0 fixed overlap 0.0
+0 overlap,handle gap,counter gap,depth 0.0 [2.00540848 5.09999935] 154.7824525558758
+-0.5 overlap,handle gap,counter gap,depth 0.0 [2.         5.09999935] 154.7824525558758
+0.5 overlap,handle gap,counter gap,depth 0.02623861080175598 [2.         5.09999935] 154.7824525558758
+-0.5 overlap 50.78596310794474
+130.4 overlap 431.7260458215389
+-3 overlap 966.3113882190839
+133 overlap 4890.50074103135
+stop -0.29 0.255767822265625
+stop -0.29 129.66238403320312
+stop 0 -0.163116455078125
+stop 0 130.11599731445312
+stop 0.29 -0.163116455078125
+stop 0.29 130.33090209960938
+mini 1 fixed overlap 0.0
+0 coupon rigid overlap 0.0
+-0.5 coupon rigid overlap 0.0
+0.5 coupon rigid overlap 0.026386067926995865
+-0.5 overlap 0.0
+130.4 overlap 0.0
+-3 overlap 0.0
+133 overlap 0.0

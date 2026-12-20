@@ -1,0 +1,7 @@
+y,height, pilot ligament, plate edge distance [41.     6.8    1.721  6.8  ]
+y,height, pilot ligament, plate edge distance [57.     9.     1.73   7.886]
+y,height, pilot ligament, plate edge distance [-14.5     3.9     1.804   3.486]
+y,height, pilot ligament, plate edge distance [ 61.1   110.772   3.294   4.594]
+projection, min gap, max overlap and angle 23 2.005408477098877 (0.0, np.float64(0.0))
+projection, min gap, max overlap and angle 25 0.09994735822358097 (0.0, np.float64(0.0))
+projection, min gap, max overlap and angle 26 0.0 (1408.1286558978745, np.float64(0.0))

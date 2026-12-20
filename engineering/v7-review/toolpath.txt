@@ -1,0 +1,19 @@
+10-Tray 227.2753 centroid from bed [1.23000e-02 1.38880e+00 2.30518e+01]
+11-Dock 163.7551 centroid from bed [25.4011 17.7981 64.9466]
+tip layer 4.6 segments 28 max path diameter 1.575
+tip layer 4.8 segments 26 max path diameter 1.347
+tip layer 5.0 segments 23 max path diameter 1.117
+tip layer 5.2 segments 11 max path diameter 0.89
+tip layer 5.4 segments 9 max path diameter 0.536
+12-Cheek-Standard 26.3815 centroid from bed [-13.6161   4.2968   1.6482]
+tip layer 4.6 segments 28 max path diameter 1.575
+tip layer 4.8 segments 25 max path diameter 1.347
+tip layer 5.0 segments 24 max path diameter 1.116
+tip layer 5.2 segments 12 max path diameter 0.89
+tip layer 5.4 segments 8 max path diameter 0.536
+12-Cheek-Light 26.3762 centroid from bed [-13.6134   4.3069   1.6477]
+tip layer 4.6 segments 23 max path diameter 1.116
+tip layer 4.8 segments 11 max path diameter 0.89
+tip layer 5.0 segments 9 max path diameter 0.536
+02-Click 41.1111 centroid from bed [-31.037    4.7843   9.3123]
+lever mass g, first moments g mm [ 16.97288111 -47.16848187 145.81600459] gravity torque at 0 and 130 0.4627228071221907 0.7983596206161918

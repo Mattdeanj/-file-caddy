@@ -1,0 +1,21 @@
+# Claude handoff | V7 review to next prototype
+
+Start at [the review](README.md). Source ae5cc75b51679f480bbf361370fa977f4d4226c9 on claude/v7. Keep all previous versions. Use a fresh branch and folder for a revision. No physical test or production slice has occurred. Use one color, no magnets, glue, feet or ballast, ten uncut sponges and one hand on an A1.
+
+## First corrections
+
+1. Derive signed moments from ROWS and AP, project each force onto its actual line of action. Change 54.15/31.85 to 50.15/35.85 for the nominal pink and rotary tests. Move the handle envelope with the rotor in verify.py. Report minimum contact and stop angles separately from the volume cutoff.
+2. Reproduce contact.txt. At y = −0.29 mm relative to the pin, θ = +0.251°, the Standard tips need 0.154 mm each. Subtract 0.2 per side for a wide assembly. Confirm where the rotor settles under gravity, pulls and screw skew before changing geometry. Test with and without a lateral hand load. Match the right root flare to the left and recheck the socket.
+3. Compare forces.txt with balance.py. A crest is wide because of the tip flat. Use signed local slopes, pin drag and work versus angle. Check entry around 8° and 122°, including release from rest. Report file extraction, motion onset, breakaway and counter slip separately.
+4. Keep Standard. Give Click physical stops at the cabinet angles and a lever hole or mark at known perpendicular distance. Retain the pin, cone, root, cam orientation and real side gap. Use alternate spacer widths for total gaps 0.6/1.0/1.4 mm. A free click past either stop is insufficient. Keep the original coupon for print screening.
+
+## Bench sequence for Matt
+
+1. Print 01-Pocket first (~29.5 g). Use actual uncut foam. Record dimensions, insertion effort, retention and rim-to-highest-point projection, including leaning handles and the longest rotary. Aim for ≤23 mm exposed within ±8.5 mm. At 25 mm exposed only 0.10 mm clearance remains. Use dummy instruments for initial cycling. Check loaded foam stays seated after turning horizontal and back.
+2. For a practical screen, measure at least ten pulls per representative group and several insertions and sponge swaps with a low-range force gauge along the working direction. Record maxima, positions and any foam motion. Pink pull and rotary insertion can close the tray. Measure counter slip on the intended surface. A preliminary middle estimate is 1.04 N pink onset, 1.28 N release, 1.79 N rotary release. At the outer edge of pink onset can be below 0.9 N. Do not assume operator loads are this low.
+3. Preview on A1, 0.4 nozzle, 0.20 layers, PLA, single color, three walls, six top/bottom, 15% gyroid, supplied orientation, exterior brim clear of slots. Try the coupon without supports. Inspect both ramps, seams, 1 mm flats, root paths, bore roofs and flare rub. Test M3 pilots and low head clearance without over-tightening.
+4. Use the stopped fixture with pins loaded down and laterally. Record gap, tip heights, first motion, crest and return. Pull perpendicular to a 50 mm lever. Each gram-force corresponds to 0.4905 N mm. Subtract baseline friction and signed lever gravity. A first screening band for spring-only exit is roughly 13–25 N mm closed and 29–57 open under the proposal assumptions. Measure both directions, no thumb on the tongues. A narrower fixture cannot validate full cheek bow or cabinet tipping.
+5. Compare baseline, 100 and 1000 cycles, 8 h and 24 h held open, then 24 h recovery closed. Inspect witness marks, set, cracks, tip wear, whitening and rubbing. These are proposed screens, not service-life qualification. Reject binding, loss of contact under normal settling, missed stops, or instrument/foam migration.
+6. Only proceed if the measured loads leave usable margin. Suggested prototype target is 1.3× highest actual file load below both predicted first movement and slip, then confirm on the cabinet. Verify one-handed open/close without lifting the base. Check empty, full and asymmetrically depleted loads. If needed use a fixed hood thumb brace. A small deliberate seating push is acceptable if unmistakably seated.
+
+Report deviations and physical observations separately from CAD. No new production model is implied by this review.
