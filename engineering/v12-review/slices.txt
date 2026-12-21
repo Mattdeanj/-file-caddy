@@ -1,0 +1,10 @@
+10-Tray supports=0 ; filament used [g] = 222.33 ; estimated printing time (normal mode) = 11h 42m 6s warnings=0
+10-Tray supports=1 ; filament used [g] = 222.73 ; estimated printing time (normal mode) = 11h 46m 20s warnings=0
+11-Dock supports=0 ; filament used [g] = 156.49 ; estimated printing time (normal mode) = 7h 50m 5s warnings=0
+11-Dock supports=1 ; filament used [g] = 156.49 ; estimated printing time (normal mode) = 7h 50m 5s warnings=0
+12-Cheek-Firm supports=0 ; filament used [g] = 26.19 ; estimated printing time (normal mode) = 1h 25m 31s warnings=0
+12-Cheek-Firm supports=1 ; filament used [g] = 26.19 ; estimated printing time (normal mode) = 1h 25m 31s warnings=0
+12-Cheek-Light supports=0 ; filament used [g] = 26.17 ; estimated printing time (normal mode) = 1h 25m 19s warnings=0
+12-Cheek-Light supports=1 ; filament used [g] = 26.17 ; estimated printing time (normal mode) = 1h 25m 19s warnings=0
+12-Cheek-Standard supports=0 ; filament used [g] = 26.18 ; estimated printing time (normal mode) = 1h 25m 25s warnings=0
+12-Cheek-Standard supports=1 ; filament used [g] = 26.18 ; estimated printing time (normal mode) = 1h 25m 25s warnings=0
