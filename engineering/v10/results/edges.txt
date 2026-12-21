@@ -1,0 +1,34 @@
+10-Tray: watertight, 1 body, extents [145.  127.3  50.4], file vs rebuilt CAD 0.0000 mm3
+11-Dock: watertight, 1 body, extents [138.07 109.89 149.79], file vs rebuilt CAD 0.0000 mm3
+12-Cheek-Standard: watertight, 1 body, extents [134.75  94.59  10.  ], file vs rebuilt CAD 0.0000 mm3
+12-Cheek-Light: watertight, 1 body, extents [134.75  94.59  10.  ], file vs rebuilt CAD 0.0000 mm3
+12-Cheek-Firm: watertight, 1 body, extents [134.75  94.59  10.  ], file vs rebuilt CAD 0.0000 mm3
+dock^cheek overlap 0.0000 | housing 152.8 W x 109.9 D x 138.1 H, pivot 57.77 above counter
+tilt -1 0 total mm3 0.0 bounds -
+tilt -1 5 total mm3 0.0 bounds -
+tilt -1 45 total mm3 0.0 bounds -
+tilt -1 90 total mm3 0.0 bounds -
+tilt -1 125 total mm3 0.0 bounds -
+tilt -1 130 total mm3 0.0 bounds -
+end -1 [0.0, -0.2, 0.0] -0.161 counter gap 5.182 handle gap capped at 6 1.747 deflections [0.825 0.279]
+end -1 [0.0, -0.2, 0.0] 130.114 counter gap 5.031 handle gap capped at 6 6.0 deflections [1.425 0.242]
+end -1 [0.0, 0.2, 0.0] -0.161 counter gap 5.182 handle gap capped at 6 1.747 deflections [1.119 0.   ]
+end -1 [0.0, 0.2, 0.0] 130.114 counter gap 5.031 handle gap capped at 6 6.0 deflections [1.082 0.585]
+end -1 [0.0, 0.0, -0.2] 0.048 counter gap 5.547 handle gap capped at 6 1.76 deflections [1.026 0.134]
+end -1 [0.0, 0.0, -0.2] 130.144 counter gap 5.267 handle gap capped at 6 6.0 deflections [1.119 0.531]
+end -1 [0.0, 0.0, 0.2] 0.048 counter gap 5.547 handle gap capped at 6 1.76 deflections [0.973 0.186]
+end -1 [0.0, 0.0, 0.2] 130.144 counter gap 5.267 handle gap capped at 6 6.0 deflections [1.371 0.278]
+tilt 1 0 total mm3 0.0 bounds -
+tilt 1 5 total mm3 0.0 bounds -
+tilt 1 45 total mm3 0.0 bounds -
+tilt 1 90 total mm3 0.0 bounds -
+tilt 1 125 total mm3 0.0 bounds -
+tilt 1 130 total mm3 0.0 bounds -
+end 1 [0.0, -0.2, 0.0] -0.161 counter gap 5.182 handle gap capped at 6 1.747 deflections [0.    1.119]
+end 1 [0.0, -0.2, 0.0] 130.114 counter gap 5.031 handle gap capped at 6 6.0 deflections [0.585 1.082]
+end 1 [0.0, 0.2, 0.0] -0.161 counter gap 5.182 handle gap capped at 6 1.747 deflections [0.279 0.825]
+end 1 [0.0, 0.2, 0.0] 130.114 counter gap 5.031 handle gap capped at 6 6.0 deflections [0.242 1.425]
+end 1 [0.0, 0.0, -0.2] 0.048 counter gap 5.547 handle gap capped at 6 1.76 deflections [0.186 0.973]
+end 1 [0.0, 0.0, -0.2] 130.144 counter gap 5.267 handle gap capped at 6 6.0 deflections [0.278 1.371]
+end 1 [0.0, 0.0, 0.2] 0.048 counter gap 5.547 handle gap capped at 6 1.76 deflections [0.134 1.026]
+end 1 [0.0, 0.0, 0.2] 130.144 counter gap 5.267 handle gap capped at 6 6.0 deflections [0.531 1.119]

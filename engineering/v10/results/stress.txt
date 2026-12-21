@@ -1,0 +1,27 @@
+10-Tray: watertight, 1 body, extents [145.  127.3  50.4], file vs rebuilt CAD 0.0000 mm3
+11-Dock: watertight, 1 body, extents [138.07 109.89 149.79], file vs rebuilt CAD 0.0000 mm3
+12-Cheek-Standard: watertight, 1 body, extents [134.75  94.59  10.  ], file vs rebuilt CAD 0.0000 mm3
+12-Cheek-Light: watertight, 1 body, extents [134.75  94.59  10.  ], file vs rebuilt CAD 0.0000 mm3
+12-Cheek-Firm: watertight, 1 body, extents [134.75  94.59  10.  ], file vs rebuilt CAD 0.0000 mm3
+dock^cheek overlap 0.0000 | housing 152.8 W x 109.9 D x 138.1 H, pivot 57.77 above counter
+('tilt', -1, 1) samples 65 worst (mm3,deg) (0, np.float64(129.0))
+('tilt', -1, 2) samples 65 worst (mm3,deg) (0, np.float64(129.0))
+('roof relief', -1) samples 65 worst (mm3,deg) (0, np.float64(128.5))
+('tilt', 1, 1) samples 65 worst (mm3,deg) (0, np.float64(129.0))
+('tilt', 1, 2) samples 65 worst (mm3,deg) (0, np.float64(129.0))
+('roof relief', 1) samples 65 worst (mm3,deg) (0, np.float64(128.5))
+hanging angle -0.1605 counter 5.139 23 mm envelope gap capped at 6 1.903 fixed L, R Std/Light/Firm centered [0.4007 0.4007 0.0007 0.6007]
+hanging angle 130.0825 counter 5.007 23 mm envelope gap capped at 6 6.0 fixed L, R Std/Light/Firm centered [1.0617 1.0617 0.6617 1.2617]
+roof angle -0.499 counter 5.254 23 mm envelope gap capped at 6 1.882 fixed L, R Std/Light/Firm centered [0.3979 0.3979 0.     0.5979]
+roof angle 129.8718 counter 5.102 23 mm envelope gap capped at 6 6.0 fixed L, R Std/Light/Firm centered [1.0353 1.0353 0.6353 1.2353]
+lifted angle -0.1619 counter 5.724 23 mm envelope gap capped at 6 1.694 fixed L, R Std/Light/Firm centered [0.697 0.697 0.297 0.897]
+lifted angle 130.5164 counter 5.343 23 mm envelope gap capped at 6 6.0 fixed L, R Std/Light/Firm centered [0.5367 0.5367 0.1368 0.7368]
+back angle 0.0826 counter 5.565 23 mm envelope gap capped at 6 1.713 fixed L, R Std/Light/Firm centered [0.6633 0.6633 0.2633 0.8634]
+back angle 130.1208 counter 5.28 23 mm envelope gap capped at 6 6.0 fixed L, R Std/Light/Firm centered [0.7309 0.7309 0.3309 0.9309]
+forward angle -0.3945 counter 5.307 23 mm envelope gap capped at 6 1.976 fixed L, R Std/Light/Firm centered [0.4441 0.4441 0.0441 0.6441]
+forward angle 130.4817 counter 5.073 23 mm envelope gap capped at 6 6.0 fixed L, R Std/Light/Firm centered [0.8558 0.8558 0.4558 1.0558]
+assembly 60.0 18 samples, max mm3 0.0
+assembly 75.0 18 samples, max mm3 0.0
+Land radius versus axle center to U slot 6.35 6.931160002915162
+Rest intersects shell, mm3 642.8706482322399
+PASS

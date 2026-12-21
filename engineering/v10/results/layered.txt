@@ -1,0 +1,9 @@
+ideal mesh          : closed 0.424, closed crest 0.794 at 4.0 deg, rise 0.370 | open crest 1.487 at 125.0 deg, open 1.079, rise 0.408
+layers 0.20 mm, phase 0.00: closed 0.442, closed crest 0.794 at 4.0 deg, rise 0.352 | open crest 1.487 at 125.0 deg, open 1.108, rise 0.379
+    max deviation from ideal over the working arc 0.034 mm; volume 20157 vs 20245 mm3
+layers 0.20 mm, phase 0.10: closed 0.440, closed crest 0.794 at 4.0 deg, rise 0.354 | open crest 1.487 at 124.5 deg, open 1.112, rise 0.375
+    max deviation from ideal over the working arc 0.034 mm; volume 20154 vs 20245 mm3
+layers 0.28 mm, phase 0.00: closed 0.452, closed crest 0.794 at 4.0 deg, rise 0.342 | open crest 1.487 at 124.5 deg, open 1.120, rise 0.367
+    max deviation from ideal over the working arc 0.049 mm; volume 20130 vs 20245 mm3
+layers 0.12 mm, phase 0.00: closed 0.433, closed crest 0.794 at 4.0 deg, rise 0.361 | open crest 1.487 at 125.0 deg, open 1.097, rise 0.390
+    max deviation from ideal over the working arc 0.020 mm; volume 20178 vs 20245 mm3
