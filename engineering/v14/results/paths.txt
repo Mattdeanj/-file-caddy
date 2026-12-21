@@ -1,0 +1,10 @@
+10-Tray layer 1 regions >0.1 mm2 1 area 13980.91
+longest layer 5 bridge move mm 10.58
+11-Dock layer 1 regions >0.1 mm2 1 area 8265.42
+tip bed Z 5.8 segments 9 XY span of centerline [0.495 0.496]
+12-Cheek-Standard layer 1 regions >0.1 mm2 1 area 8143.26
+tip bed Z 5.8 segments 9 XY span of centerline [0.495 0.496]
+12-Cheek-Light layer 1 regions >0.1 mm2 1 area 8143.26
+tip bed Z 5.4 segments 9 XY span of centerline [0.495 0.496]
+12-Cheek-Firm layer 1 regions >0.1 mm2 1 area 8143.26
+tip bed Z 6.0 segments 9 XY span of centerline [0.495 0.496]
