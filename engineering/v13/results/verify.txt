@@ -1,0 +1,48 @@
+10-Tray: watertight, 1 body, extents [135.  127.8  55.4], file vs rebuilt CAD 0.0000 mm3
+11-Dock: watertight, 1 body, extents [141.92 114.45 139.79], file vs rebuilt CAD 0.0000 mm3
+12-Cheek-Standard: watertight, 1 body, extents [137.61  97.57  10.  ], file vs rebuilt CAD -0.0000 mm3
+12-Cheek-Light: watertight, 1 body, extents [137.61  97.57  10.  ], file vs rebuilt CAD -0.0000 mm3
+12-Cheek-Firm: watertight, 1 body, extents [137.61  97.57  10.  ], file vs rebuilt CAD -0.0000 mm3
+dock^cheek overlap 0.0000 | housing 142.8 W x 114.4 D x 141.9 H, pivot 60.07 above counter
+
+-- rigid sweep 0.5..129 deg in 0.5 deg steps, tray displaced inside its bearing play (axial, back, up) --
+hanging on pins (normal)   axial +0.0 (tray offset back +0.00, up -0.04): overlap between the stops 0.0000 mm3; at 0 deg 0.00, at 130 deg 0.00; handle-envelope gap 1.97; counter gap 5.61; swing depth 158.8
+hanging on pins (normal)   axial -0.5 (tray offset back +0.00, up -0.04): overlap between the stops 0.0000 mm3; at 0 deg 0.00, at 130 deg 0.00; handle-envelope gap 1.97; counter gap 5.61; swing depth 158.8
+hanging on pins (normal)   axial +0.5 (tray offset back +0.00, up -0.04): overlap between the stops 0.0000 mm3; at 0 deg 0.00, at 130 deg 0.00; handle-envelope gap 1.97; counter gap 5.61; swing depth 158.8
+socket centred on pin      axial +0.0 (tray offset back +0.00, up +0.25): overlap between the stops 0.0000 mm3; at 0 deg 0.00, at 130 deg 0.00; handle-envelope gap 1.86; counter gap 5.90; swing depth 158.8
+play 0 deg                 axial +0.0 (tray offset back +0.29, up +0.25): overlap between the stops 0.0000 mm3; at 0 deg 9.44, at 130 deg 0.00; handle-envelope gap 1.71; counter gap 5.90; swing depth 158.5
+play 0 deg                 axial +0.5 (tray offset back +0.29, up +0.25): overlap between the stops 0.0000 mm3; at 0 deg 9.44, at 130 deg 0.00; handle-envelope gap 1.71; counter gap 5.90; swing depth 158.5
+play 45 deg                axial +0.0 (tray offset back +0.21, up +0.46): overlap between the stops 0.0000 mm3; at 0 deg 0.53, at 130 deg 0.00; handle-envelope gap 1.59; counter gap 6.11; swing depth 158.6
+play 45 deg                axial +0.5 (tray offset back +0.21, up +0.46): overlap between the stops 0.0000 mm3; at 0 deg 0.53, at 130 deg 0.00; handle-envelope gap 1.59; counter gap 6.11; swing depth 158.6
+play 90 deg                axial +0.0 (tray offset back +0.00, up +0.54): overlap between the stops 0.0000 mm3; at 0 deg 0.00, at 130 deg 0.00; handle-envelope gap 1.59; counter gap 6.19; swing depth 158.8
+play 90 deg                axial +0.5 (tray offset back +0.00, up +0.54): overlap between the stops 0.0000 mm3; at 0 deg 0.00, at 130 deg 0.00; handle-envelope gap 1.59; counter gap 6.19; swing depth 158.8
+play 135 deg               axial +0.0 (tray offset back -0.21, up +0.46): overlap between the stops 0.0000 mm3; at 0 deg 0.00, at 130 deg 0.00; handle-envelope gap 1.76; counter gap 6.11; swing depth 159.0
+play 135 deg               axial +0.5 (tray offset back -0.21, up +0.46): overlap between the stops 0.0000 mm3; at 0 deg 0.00, at 130 deg 0.00; handle-envelope gap 1.76; counter gap 6.11; swing depth 159.0
+play 180 deg               axial +0.0 (tray offset back -0.29, up +0.25): overlap between the stops 0.0000 mm3; at 0 deg 0.00, at 130 deg 0.00; handle-envelope gap 1.98; counter gap 5.90; swing depth 159.1
+play 180 deg               axial +0.5 (tray offset back -0.29, up +0.25): overlap between the stops 0.0000 mm3; at 0 deg 0.00, at 130 deg 0.00; handle-envelope gap 1.98; counter gap 5.90; swing depth 159.1
+play 225 deg               axial +0.0 (tray offset back -0.21, up +0.04): overlap between the stops 0.0000 mm3; at 0 deg 0.00, at 130 deg 0.00; handle-envelope gap 2.13; counter gap 5.70; swing depth 159.0
+play 225 deg               axial +0.5 (tray offset back -0.21, up +0.04): overlap between the stops 0.0000 mm3; at 0 deg 0.00, at 130 deg 0.00; handle-envelope gap 2.13; counter gap 5.70; swing depth 159.0
+play 315 deg               axial +0.0 (tray offset back +0.21, up +0.04): overlap between the stops 0.0000 mm3; at 0 deg 0.53, at 130 deg 0.00; handle-envelope gap 1.82; counter gap 5.70; swing depth 158.6
+play 315 deg               axial +0.5 (tray offset back +0.21, up +0.04): overlap between the stops 0.0000 mm3; at 0 deg 0.53, at 130 deg 0.00; handle-envelope gap 1.82; counter gap 5.70; swing depth 158.6
+
+stop angles, tray hanging on its pins: closed -0.161, open 130.083
+
+-- follower deflection per side (mm), ideal mesh --
+right, Standard: at closed 0.423, closed crest 0.793 at 3.75 deg, clear 24.00..98.75 deg, open crest 1.487 at 124.75 deg, at open 1.079
+left/right max difference 0.0000; max |mesh - designed| 0.029
+
+-- preload at the stops under combined errors (mm, left/right). "short" = each follower 0.2 mm short (1.4 mm total side clearance) plus 0.1 mm tip rounding --
+  hanging on pins (normal)             closed rests at  -0.14 deg: 0.404/0.404, short 0.104/0.104 | open rests at 130.06 deg: 1.066/1.066, short 0.766/0.766
+    + tray 0.25 toward right cheek     closed rests at  -0.14 deg: 0.154/0.654, short 0.000/0.354 | open rests at 130.06 deg: 0.816/1.316, short 0.516/1.016
+  socket centred on pin                closed rests at  -0.14 deg: 0.555/0.555, short 0.255/0.255 | open rests at 130.28 deg: 0.799/0.799, short 0.499/0.499
+  play forward                         closed rests at  -0.37 deg: 0.447/0.447, short 0.147/0.147 | open rests at 130.46 deg: 0.859/0.859, short 0.559/0.559
+  play back                            closed rests at   0.10 deg: 0.666/0.666, short 0.366/0.366 | open rests at 130.10 deg: 0.734/0.734, short 0.434/0.434
+  lifted to top of play                closed rests at  -0.14 deg: 0.699/0.699, short 0.399/0.399 | open rests at 130.50 deg: 0.540/0.540, short 0.240/0.240
+  tight sockets (0.15 play), hanging   closed rests at  -0.14 deg: 0.479/0.479, short 0.179/0.179 | open rests at 130.17 deg: 0.935/0.935, short 0.635/0.635
+
+-- right cheek variants (left spring fixed; tray re-centres by half the difference) --
+  Standard: follower 2.8 mm; per-side deflection closed 0.423, closed crest 0.793, open crest 1.487, open 1.079
+  Light: follower 2.4 mm; per-side deflection closed 0.223, closed crest 0.593, open crest 1.287, open 0.879
+  Firm: follower 3.0 mm; per-side deflection closed 0.523, closed crest 0.893, open crest 1.587, open 1.179
+
+tray forced hard against one cheek at the open crest: 1.99 mm deflection, strain 0.41%; nominal crest 0.31%; at rest open 0.22%, closed 0.09%

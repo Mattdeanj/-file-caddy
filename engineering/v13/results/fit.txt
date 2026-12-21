@@ -1,0 +1,25 @@
+10-Tray: watertight, 1 body, extents [135.  127.8  55.4], file vs rebuilt CAD 0.0000 mm3
+11-Dock: watertight, 1 body, extents [141.92 114.45 139.79], file vs rebuilt CAD 0.0000 mm3
+12-Cheek-Standard: watertight, 1 body, extents [137.61  97.57  10.  ], file vs rebuilt CAD -0.0000 mm3
+12-Cheek-Light: watertight, 1 body, extents [137.61  97.57  10.  ], file vs rebuilt CAD -0.0000 mm3
+12-Cheek-Firm: watertight, 1 body, extents [137.61  97.57  10.  ], file vs rebuilt CAD -0.0000 mm3
+dock^cheek overlap 0.0000 | housing 142.8 W x 114.4 D x 141.9 H, pivot 60.07 above counter
+Raw triangle width / normal height / sloping side 48.0 47.25462940284264 53.0
+pocket depth 50.5 | straight-edge height 47.25462940284264 | arc crown height 53.0
+0 0 [47.5 19.5 16.5] rim to floor 50.5 proxy foam overlap with ribs mm3 88.139
+0 1 [47.5 19.5 16.5] rim to floor 50.5 proxy foam overlap with ribs mm3 88.139
+0 2 [47.5 19.5 16.5] rim to floor 50.5 proxy foam overlap with ribs mm3 88.139
+0 3 [47.5 19.5 16.5] rim to floor 50.5 proxy foam overlap with ribs mm3 88.139
+0 4 [47.5 19.5 16.5] rim to floor 50.5 proxy foam overlap with ribs mm3 88.139
+1 0 [47.5 19.5 16.5] rim to floor 50.5 proxy foam overlap with ribs mm3 88.139
+1 1 [47.5 19.5 16.5] rim to floor 50.5 proxy foam overlap with ribs mm3 88.139
+1 2 [47.5 19.5 16.5] rim to floor 50.5 proxy foam overlap with ribs mm3 88.139
+1 3 [47.5 19.5 16.5] rim to floor 50.5 proxy foam overlap with ribs mm3 88.139
+1 4 [47.5 19.5 16.5] rim to floor 50.5 proxy foam overlap with ribs mm3 88.139
+60-file illustration, max exposed / row offset 20.420380824299237 2.9970198329823283
+worst shaft outside foam below surface and file/plastic interference mm3 0.0 0.0
+screw 0 y,z 41.0 -53.2702830030293 missing stock to 2.75 radius mm3 0.0 plate hit 0.0 5.5 head to table mm 4.049999999999997
+screw 1 y,z 57.0 -51.070283003029296 missing stock to 2.75 radius mm3 0.0 plate hit 0.0 5.5 head to table mm 6.25
+screw 2 y,z -14.5 -56.1702830030293 missing stock to 2.75 radius mm3 0.0 plate hit 0.0 5.5 head to table mm 1.1499999999999986
+screw 3 y,z 63.1 53 missing stock to 2.75 radius mm3 0.0 plate hit 0.0 5.5 head to table mm 110.32028300302929
+PASS
