@@ -1,0 +1,2 @@
+10-Tray s0 ; filament used [g] = 240.82 ; estimated printing time (normal mode) = 12h 40m 5s warn=0
+10-Tray s1 ; filament used [g] = 241.33 ; estimated printing time (normal mode) = 12h 45m 24s warn=0
