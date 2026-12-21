@@ -1,0 +1,11 @@
+reimport center [-65.  -46.9   1.6] max vertex distance 0.0
+reimport center [-65.   57.1   1.6] max vertex distance 0.0
+reimport center [ 67.9 -14.    1.6] max vertex distance 0.0
+three cheeks [238.66555786 198.58589172  10.        ] bed positions relative to center [[-118.372612    -99.29294586    0.        ]
+ [ 120.29294586   99.29294586   10.        ]]
+All-Three-Cheeks.3mf warnings=0
+; filament used [g] = 78.50
+; estimated printing time (normal mode) = 4h 17m 3s
+10-Tray.3mf warnings=0
+; filament used [g] = 223.20
+; estimated printing time (normal mode) = 12h 22m 57s

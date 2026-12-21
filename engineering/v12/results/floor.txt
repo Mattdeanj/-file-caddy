@@ -1,0 +1,16 @@
+10-Tray-s0
+bed z 2.8 probes near material within 0.26 10
+bed z 3.0 probes near material within 0.26 10
+bed z 3.2 probes near material within 0.26 10
+bed z 3.4 probes near material within 0.26 0
+bed z 3.6 probes near material within 0.26 0
+bed z 3.8 probes near material within 0.26 0
+bed z 4.0 probes near material within 0.26 0
+10-Tray.3mf-classic
+bed z 2.8 probes near material within 0.26 10
+bed z 3.0 probes near material within 0.26 10
+bed z 3.2 probes near material within 0.26 10
+bed z 3.4 probes near material within 0.26 0
+bed z 3.6 probes near material within 0.26 0
+bed z 3.8 probes near material within 0.26 0
+bed z 4.0 probes near material within 0.26 0
