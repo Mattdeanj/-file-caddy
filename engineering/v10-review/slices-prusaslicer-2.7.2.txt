@@ -1,0 +1,6 @@
+10-Tray-s0 ; filament used [g] = 230.17 warnings=0
+11-Dock-s0 ; filament used [g] = 165.67 warnings=0
+11-Dock-s1 ; filament used [g] = 165.67 warnings=0
+12-Cheek-Standard-s0 ; filament used [g] = 26.18 warnings=0
+12-Cheek-Light-s0 ; filament used [g] = 26.17 warnings=0
+12-Cheek-Firm-s0 ; filament used [g] = 26.19 warnings=0

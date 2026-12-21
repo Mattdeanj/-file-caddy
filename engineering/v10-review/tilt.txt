@@ -1,0 +1,12 @@
+Axial travel before first contact (mm) and outer radius of the contact patch's bounding box (mm), tray tilted in its bearings.
+Bearing play (8.6 socket on 8.0 pin) allows about 0.20 to 0.23 degrees; at 0.24 the sockets themselves bind.
+
+V10 (SIDE_GAP 0.9, lands 0.4 x r6.35)
+ no tilt        : 0.500 mm at every tray angle, contact inside r 6.35 (bbox corner 9.0)
+ 0.20 deg about y: 0.477 mm at every tray angle, contact inside r 6.35
+ 0.20 deg about z: 0.477 mm at every tray angle, contact inside r 6.35
+V9 (SIDE_GAP 0.5, flat walls)
+ no tilt        : 0.500 mm, contact patch reaches r 61 to 74 (whole side wall)
+ 0.20 deg about y: 0.335 to 0.436 mm, contact at r 36 to 61
+ 0.20 deg about z: 0.440 mm, contact at r 23 to 52
+Tray angles sampled: 2, 10, 30, 50, 70, 90, 110, 128 degrees.
