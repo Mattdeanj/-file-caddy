@@ -1,0 +1,5 @@
+reimport center [-64.5 -45.9   1.6] max vertex distance 0.0
+reimport center [-64.8  57.1   1.6] max vertex distance 0.0
+reimport center [ 66.9 -13.5   1.6] max vertex distance 0.0
+three cheeks [241.50767517 200.80905151  10.        ] bed positions relative to center [[-119.80570984 -100.70196533    0.        ]
+ [ 121.70196533  100.10708618   10.        ]]

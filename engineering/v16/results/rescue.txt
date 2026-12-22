@@ -1,0 +1,21 @@
+10-Tray: watertight, 1 body, extents [135.  127.8  55.4], file vs rebuilt CAD 0.0000 mm3
+11-Dock: watertight, 1 body, extents [141.92 114.45 145.6 ], file vs rebuilt CAD 0.0000 mm3
+12-Cheek-Standard: watertight, 1 body, extents [137.61  97.4   10.  ], file vs rebuilt CAD 0.0000 mm3
+12-Cheek-Light: watertight, 1 body, extents [137.61  97.4   10.  ], file vs rebuilt CAD 0.0000 mm3
+12-Cheek-Firm: watertight, 1 body, extents [137.61  97.4   10.  ], file vs rebuilt CAD 0.0000 mm3
+dock^cheek overlap 0.0000 | housing 145.6 W x 114.4 D x 141.9 H, pivot 60.07 above counter
+12-Cheek-Rescue: watertight, 1 body, extents [137.61  96.21  10.  ], file vs rebuilt CAD 0.0000 mm3
+pilot -5.6 -56.6 missing stock, blocked bore, missing head pad, screw clash [0.0, 0, 0.0, 0]
+counter gap 0.7202830030292944 thread length in dock 6.989999999999995
+pilot 65.4 40.0 missing stock, blocked bore, missing head pad, screw clash [0.0, 0, 0.0, 0]
+counter gap 97.32028300302929 thread length in dock 6.989999999999995
+oversize stud -14.3 -55.25 margin 0.249154670657521
+oversize stud 60.0 -52.2 margin 0.2491559884049483
+oversize stud 63.1 53 margin 0.24915600599645416
+straight entry maximum intersection 0.0
+screw mode [0, 0, -0.045] max hit 4.8539973797008464e-06 min gap 1.9738614681721458
+screw mode [0.5, 0, -0.045] max hit 4.85538537379631e-06 min gap 1.9738614681721458
+screw mode [-0.5, 0, -0.045] max hit 4.8526093856012794e-06 min gap 1.9738614681721458
+screw mode [0, 0.205, 0.455] max hit 0 min gap 1.5899011937286673
+screw mode [0, 0, 0.54] max hit 0 min gap 1.5922725957497808
+PASS

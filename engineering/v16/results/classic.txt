@@ -1,0 +1,6 @@
+All-Three-Cheeks.3mf warnings=0
+; filament used [g] = 78.02
+; estimated printing time (normal mode) = 4h 13m 28s
+10-Tray.3mf warnings=0
+; filament used [g] = 241.69
+; estimated printing time (normal mode) = 13h 28m 35s

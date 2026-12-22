@@ -1,0 +1,35 @@
+stud -14.3 -55.25
+height 141.0 estimated outside diameter 4.664
+height 142.8 estimated outside diameter 4.737
+height 143.2 estimated outside diameter 5.517
+height 144.4 estimated outside diameter 7.698
+height 145.4 estimated outside diameter 7.698
+cheek layer Z 0.2 min cardinal radius 2.654
+cheek layer Z 1.4 min cardinal radius 2.679
+cheek layer Z 3 min cardinal radius 3.304
+stud 60.0 -52.2
+height 141.0 estimated outside diameter 4.664
+height 142.8 estimated outside diameter 4.737
+height 143.2 estimated outside diameter 5.517
+height 144.4 estimated outside diameter 7.698
+height 145.4 estimated outside diameter 7.698
+cheek layer Z 0.2 min cardinal radius 2.756
+cheek layer Z 1.4 min cardinal radius 2.781
+cheek layer Z 3 min cardinal radius 3.407
+stud 63.1 53
+height 141.0 estimated outside diameter 4.664
+height 142.8 estimated outside diameter 4.737
+height 143.2 estimated outside diameter 5.517
+height 144.4 estimated outside diameter 7.698
+height 145.4 estimated outside diameter 7.698
+cheek layer Z 0.2 min cardinal radius 2.757
+cheek layer Z 1.4 min cardinal radius 2.789
+cheek layer Z 3 min cardinal radius 3.415
+latch section Z 0.2 width 2.252
+latch section Z 1.4 width 2.202
+latch section Z 3.0 width 2.202
+PASS
+pilot -5.6 -56.6 diameters [2.582 2.578]
+rescue -5.6 -56.6 diameters [3.494 3.48 ]
+pilot 65.4 40.0 diameters [2.584 2.579]
+rescue 65.4 40.0 diameters [3.476 3.48 ]
