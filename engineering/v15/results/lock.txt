@@ -1,0 +1,32 @@
+10-Tray: watertight, 1 body, extents [135.  127.8  55.4], file vs rebuilt CAD 0.0000 mm3
+11-Dock: watertight, 1 body, extents [141.92 114.45 145.6 ], file vs rebuilt CAD 0.0000 mm3
+12-Cheek-Standard: watertight, 1 body, extents [137.61  97.45  10.  ], file vs rebuilt CAD -0.0000 mm3
+12-Cheek-Light: watertight, 1 body, extents [137.61  97.45  10.  ], file vs rebuilt CAD -0.0000 mm3
+12-Cheek-Firm: watertight, 1 body, extents [137.61  97.45  10.  ], file vs rebuilt CAD -0.0000 mm3
+dock^cheek overlap 0.0000 | housing 145.6 W x 114.4 D x 141.9 H, pivot 60.07 above counter
+Standard worst volume, axial vs dock / any vs tray / turn vs rigid dock [0.0, 0.0, 0.0]
+Light worst volume, axial vs dock / any vs tray / turn vs rigid dock [0.0, 0.0, 0.0]
+Firm worst volume, axial vs dock / any vs tray / turn vs rigid dock [0.0, 0.0, 0.0]
+unflexed interference deg/mm3 0 0
+unflexed interference deg/mm3 0.2 0
+unflexed interference deg/mm3 0.6 0.82631
+unflexed interference deg/mm3 1 2.49533
+unflexed interference deg/mm3 2 6.00877
+unflexed interference deg/mm3 4 8.43639
+unflexed interference deg/mm3 6 1.50908
+unflexed interference deg/mm3 8 0
+unflexed interference deg/mm3 12 0
+unflexed interference deg/mm3 16 0
+straight pull, mm and interference mm3 0 0
+straight pull, mm and interference mm3 0.1 0
+straight pull, mm and interference mm3 0.2 0
+straight pull, mm and interference mm3 0.3 0.031223210964841305
+straight pull, mm and interference mm3 0.4 0.30737023416129594
+peak ideal tip lift, angle (1.672119140625, np.float64(0.45)) min keeper clearance held 2.10 0.41745067281054127
+clearance to upper wall at 2.1 0.4541923767920082
+lift 1.672119140625 nominal strain % 0.3590947238170618 beam force N at 2.4 to 3.5 GPa [0.53204647 0.7759011 ]
+lift 2.1 nominal strain % 0.45098396501457716 beam force N at 2.4 to 3.5 GPa [0.66819257 0.9744475 ]
+stud -14.3 -55.25 radial clearance 2.598607927438548 minus 2.35 head overlap area 17.52463190268966
+stud 58.0 -52.2 radial clearance 2.5986079274385485 minus 2.35 head overlap area 17.525252435417645
+stud 63.1 53 radial clearance 2.598607927438548 minus 2.35 head overlap area 17.525431689234036
+PASS

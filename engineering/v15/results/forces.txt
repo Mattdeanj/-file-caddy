@@ -1,0 +1,73 @@
+tray 240.8 g, CG (3.91,8.49) about the pivot; dock 165.1 g; cheek 25.9 g; printed total 432 g
+row arms about the pivot, rotary to pink: [-35.85 -14.35   7.15  28.65  50.15] | opening grip horizontal arm 55.3 mm at 115 mm height | closing lip arm 77.9 mm
+--- Standard cheek, 30 g contents evenly spread: weight 4.53 N; gravity -17.6 N.mm closed, +28.3 open, reverses at 38.4 deg | cabinet slides at 1.13 N (counter friction 0.25) or 0.68 N (0.15); tips at 2.26 N on the pocket; front lifts at 1.79 N on the lip; slides on a file-axis pull at 1.36 N (0.25) or 0.90 N (0.15)
+  E 2400 MPa, cam friction 0.2: open 28.4 N.mm = 0.51 N at the pocket | close 57.7 N.mm = 0.74 N lift on the lip | pink pull: tray starts to move at 1.02 N, lets go at 1.15 N | rotary push lets go at 1.61 N | final push needed: closing 0.0, opening 0.0 N.mm
+  E 3000 MPa, cam friction 0.3: open 33.4 N.mm = 0.60 N at the pocket | close 72.1 N.mm = 0.93 N lift on the lip | pink pull: tray starts to move at 1.24 N, lets go at 1.44 N | rotary push lets go at 2.01 N | final push needed: closing 0.0, opening 0.0 N.mm
+  E 3500 MPa, cam friction 0.35: open 37.4 N.mm = 0.68 N at the pocket | close 84.3 N.mm = 1.08 N lift on the lip | pink pull: tray starts to move at 1.43 N, lets go at 1.68 N | rotary push lets go at 2.35 N | final push needed: closing 0.0, opening 0.0 N.mm
+--- empty tray: weight 4.24 N; gravity -9.2 N.mm closed, +21.3 open, reverses at 24.7 deg | cabinet slides at 1.06 N (counter friction 0.25) or 0.64 N (0.15); tips at 2.09 N on the pocket; front lifts at 1.61 N on the lip; slides on a file-axis pull at 1.27 N (0.25) or 0.84 N (0.15)
+  E 2400 MPa, cam friction 0.2: open 20.2 N.mm = 0.36 N at the pocket | close 50.9 N.mm = 0.65 N lift on the lip | pink pull: tray starts to move at 0.88 N, lets go at 1.02 N | rotary push lets go at 1.42 N | final push needed: closing 1.6, opening 0.0 N.mm
+  E 3000 MPa, cam friction 0.3: open 25.1 N.mm = 0.45 N at the pocket | close 65.3 N.mm = 0.84 N lift on the lip | pink pull: tray starts to move at 1.10 N, lets go at 1.30 N | rotary push lets go at 1.82 N | final push needed: closing 3.8, opening 0.0 N.mm
+  E 3500 MPa, cam friction 0.35: open 29.2 N.mm = 0.53 N at the pocket | close 77.4 N.mm = 0.99 N lift on the lip | pink pull: tray starts to move at 1.29 N, lets go at 1.54 N | rotary push lets go at 2.16 N | final push needed: closing 6.3, opening 2.6 N.mm
+--- 60 g contents: weight 4.82 N; gravity -25.9 N.mm closed, +35.3 open, reverses at 46.9 deg | cabinet slides at 1.21 N (counter friction 0.25) or 0.72 N (0.15); tips at 2.43 N on the pocket; front lifts at 1.98 N on the lip; slides on a file-axis pull at 1.45 N (0.25) or 0.96 N (0.15)
+  E 2400 MPa, cam friction 0.2: open 36.7 N.mm = 0.66 N at the pocket | close 64.6 N.mm = 0.83 N lift on the lip | pink pull: tray starts to move at 1.16 N, lets go at 1.29 N | rotary push lets go at 1.80 N | final push needed: closing 0.0, opening 0.0 N.mm
+  E 3000 MPa, cam friction 0.3: open 41.6 N.mm = 0.75 N at the pocket | close 78.9 N.mm = 1.01 N lift on the lip | pink pull: tray starts to move at 1.38 N, lets go at 1.57 N | rotary push lets go at 2.20 N | final push needed: closing 0.0, opening 0.0 N.mm
+  E 3500 MPa, cam friction 0.35: open 45.7 N.mm = 0.83 N at the pocket | close 91.1 N.mm = 1.17 N lift on the lip | pink pull: tray starts to move at 1.57 N, lets go at 1.82 N | rotary push lets go at 2.54 N | final push needed: closing 0.0, opening 0.0 N.mm
+--- 30 g, all in the back two rows: weight 4.53 N; gravity -17.6 N.mm closed, +20.8 open, reverses at 54.7 deg | cabinet slides at 1.13 N (counter friction 0.25) or 0.68 N (0.15); tips at 2.26 N on the pocket; front lifts at 1.74 N on the lip; slides on a file-axis pull at 1.36 N (0.25) or 0.90 N (0.15)
+  E 2400 MPa, cam friction 0.2: open 28.8 N.mm = 0.52 N at the pocket | close 50.1 N.mm = 0.64 N lift on the lip | pink pull: tray starts to move at 0.87 N, lets go at 1.00 N | rotary push lets go at 1.40 N | final push needed: closing 0.0, opening 0.0 N.mm
+  E 3000 MPa, cam friction 0.3: open 33.8 N.mm = 0.61 N at the pocket | close 64.5 N.mm = 0.83 N lift on the lip | pink pull: tray starts to move at 1.09 N, lets go at 1.29 N | rotary push lets go at 1.80 N | final push needed: closing 0.0, opening 0.0 N.mm
+  E 3500 MPa, cam friction 0.35: open 37.8 N.mm = 0.68 N at the pocket | close 76.6 N.mm = 0.98 N lift on the lip | pink pull: tray starts to move at 1.28 N, lets go at 1.53 N | rotary push lets go at 2.14 N | final push needed: closing 0.0, opening 4.5 N.mm
+--- 30 g; total side clearance 1.4 mm instead of 1.0 (each follower 0.2 short): weight 4.53 N; gravity -17.6 N.mm closed, +28.3 open, reverses at 38.4 deg | cabinet slides at 1.13 N (counter friction 0.25) or 0.68 N (0.15); tips at 2.26 N on the pocket; front lifts at 1.79 N on the lip; slides on a file-axis pull at 1.36 N (0.25) or 0.90 N (0.15)
+  E 2400 MPa, cam friction 0.2: open 25.7 N.mm = 0.46 N at the pocket | close 53.8 N.mm = 0.69 N lift on the lip | pink pull: tray starts to move at 0.94 N, lets go at 1.07 N | rotary push lets go at 1.50 N | final push needed: closing 0.0, opening 0.0 N.mm
+  E 3000 MPa, cam friction 0.3: open 29.3 N.mm = 0.53 N at the pocket | close 66.2 N.mm = 0.85 N lift on the lip | pink pull: tray starts to move at 1.12 N, lets go at 1.32 N | rotary push lets go at 1.85 N | final push needed: closing 0.0, opening 0.0 N.mm
+  E 3500 MPa, cam friction 0.35: open 32.2 N.mm = 0.58 N at the pocket | close 76.6 N.mm = 0.98 N lift on the lip | pink pull: tray starts to move at 1.27 N, lets go at 1.53 N | rotary push lets go at 2.14 N | final push needed: closing 0.0, opening 0.0 N.mm
+--- 30 g; total side clearance 0.6 mm (each follower 0.2 deeper): weight 4.53 N; gravity -17.6 N.mm closed, +28.3 open, reverses at 38.4 deg | cabinet slides at 1.13 N (counter friction 0.25) or 0.68 N (0.15); tips at 2.26 N on the pocket; front lifts at 1.79 N on the lip; slides on a file-axis pull at 1.36 N (0.25) or 0.90 N (0.15)
+  E 2400 MPa, cam friction 0.2: open 31.1 N.mm = 0.56 N at the pocket | close 61.6 N.mm = 0.79 N lift on the lip | pink pull: tray starts to move at 1.10 N, lets go at 1.23 N | rotary push lets go at 1.72 N | final push needed: closing 0.0, opening 0.0 N.mm
+  E 3000 MPa, cam friction 0.3: open 37.5 N.mm = 0.68 N at the pocket | close 78.0 N.mm = 1.00 N lift on the lip | pink pull: tray starts to move at 1.36 N, lets go at 1.56 N | rotary push lets go at 2.18 N | final push needed: closing 0.0, opening 0.0 N.mm
+  E 3500 MPa, cam friction 0.35: open 42.7 N.mm = 0.77 N at the pocket | close 91.9 N.mm = 1.18 N lift on the lip | pink pull: tray starts to move at 1.58 N, lets go at 1.83 N | rotary push lets go at 2.56 N | final push needed: closing 1.0, opening 0.0 N.mm
+--- 30 g; springs relaxed 25% (creep): weight 4.53 N; gravity -17.6 N.mm closed, +28.3 open, reverses at 38.4 deg | cabinet slides at 1.13 N (counter friction 0.25) or 0.68 N (0.15); tips at 2.26 N on the pocket; front lifts at 1.79 N on the lip; slides on a file-axis pull at 1.36 N (0.25) or 0.90 N (0.15)
+  E 2400 MPa, cam friction 0.2: open 26.0 N.mm = 0.47 N at the pocket | close 50.9 N.mm = 0.65 N lift on the lip | pink pull: tray starts to move at 0.92 N, lets go at 1.01 N | rotary push lets go at 1.42 N | final push needed: closing 0.0, opening 0.0 N.mm
+  E 3000 MPa, cam friction 0.3: open 29.7 N.mm = 0.54 N at the pocket | close 61.7 N.mm = 0.79 N lift on the lip | pink pull: tray starts to move at 1.08 N, lets go at 1.23 N | rotary push lets go at 1.72 N | final push needed: closing 0.0, opening 0.0 N.mm
+  E 3500 MPa, cam friction 0.35: open 32.8 N.mm = 0.59 N at the pocket | close 70.8 N.mm = 0.91 N lift on the lip | pink pull: tray starts to move at 1.22 N, lets go at 1.41 N | rotary push lets go at 1.97 N | final push needed: closing 0.0, opening 0.0 N.mm
+--- 30 g; no bearing drag: weight 4.53 N; gravity -17.6 N.mm closed, +28.3 open, reverses at 38.4 deg | cabinet slides at 1.13 N (counter friction 0.25) or 0.68 N (0.15); tips at 2.26 N on the pocket; front lifts at 1.79 N on the lip; slides on a file-axis pull at 1.36 N (0.25) or 0.90 N (0.15)
+  E 2400 MPa, cam friction 0.2: open 26.4 N.mm = 0.48 N at the pocket | close 55.7 N.mm = 0.72 N lift on the lip | pink pull: tray starts to move at 0.98 N, lets go at 1.11 N | rotary push lets go at 1.55 N | final push needed: closing 0.0, opening 0.0 N.mm
+  E 3000 MPa, cam friction 0.3: open 31.4 N.mm = 0.57 N at the pocket | close 70.1 N.mm = 0.90 N lift on the lip | pink pull: tray starts to move at 1.20 N, lets go at 1.40 N | rotary push lets go at 1.96 N | final push needed: closing 0.0, opening 0.0 N.mm
+  E 3500 MPa, cam friction 0.35: open 35.4 N.mm = 0.64 N at the pocket | close 82.3 N.mm = 1.06 N lift on the lip | pink pull: tray starts to move at 1.39 N, lets go at 1.64 N | rotary push lets go at 2.29 N | final push needed: closing 0.0, opening 0.0 N.mm
+--- 30 g; bearing drag 5 N.mm: weight 4.53 N; gravity -17.6 N.mm closed, +28.3 open, reverses at 38.4 deg | cabinet slides at 1.13 N (counter friction 0.25) or 0.68 N (0.15); tips at 2.26 N on the pocket; front lifts at 1.79 N on the lip; slides on a file-axis pull at 1.36 N (0.25) or 0.90 N (0.15)
+  E 2400 MPa, cam friction 0.2: open 31.4 N.mm = 0.57 N at the pocket | close 60.7 N.mm = 0.78 N lift on the lip | pink pull: tray starts to move at 1.08 N, lets go at 1.21 N | rotary push lets go at 1.69 N | final push needed: closing 0.0, opening 0.0 N.mm
+  E 3000 MPa, cam friction 0.3: open 36.4 N.mm = 0.66 N at the pocket | close 75.1 N.mm = 0.96 N lift on the lip | pink pull: tray starts to move at 1.30 N, lets go at 1.50 N | rotary push lets go at 2.10 N | final push needed: closing 0.0, opening 0.0 N.mm
+  E 3500 MPa, cam friction 0.35: open 40.4 N.mm = 0.73 N at the pocket | close 87.3 N.mm = 1.12 N lift on the lip | pink pull: tray starts to move at 1.49 N, lets go at 1.74 N | rotary push lets go at 2.43 N | final push needed: closing 1.3, opening 0.0 N.mm
+--- Light right cheek, 30 g: weight 4.53 N; gravity -17.6 N.mm closed, +28.3 open, reverses at 38.4 deg | cabinet slides at 1.13 N (counter friction 0.25) or 0.68 N (0.15); tips at 2.26 N on the pocket; front lifts at 1.79 N on the lip; slides on a file-axis pull at 1.36 N (0.25) or 0.90 N (0.15)
+  E 2400 MPa, cam friction 0.2: open 25.7 N.mm = 0.46 N at the pocket | close 53.8 N.mm = 0.69 N lift on the lip | pink pull: tray starts to move at 0.94 N, lets go at 1.07 N | rotary push lets go at 1.50 N | final push needed: closing 0.0, opening 0.0 N.mm
+  E 3000 MPa, cam friction 0.3: open 29.3 N.mm = 0.53 N at the pocket | close 66.2 N.mm = 0.85 N lift on the lip | pink pull: tray starts to move at 1.12 N, lets go at 1.32 N | rotary push lets go at 1.85 N | final push needed: closing 0.0, opening 0.0 N.mm
+  E 3500 MPa, cam friction 0.35: open 32.2 N.mm = 0.58 N at the pocket | close 76.6 N.mm = 0.98 N lift on the lip | pink pull: tray starts to move at 1.27 N, lets go at 1.53 N | rotary push lets go at 2.14 N | final push needed: closing 0.0, opening 0.0 N.mm
+--- Firm right cheek, 30 g: weight 4.53 N; gravity -17.6 N.mm closed, +28.3 open, reverses at 38.4 deg | cabinet slides at 1.13 N (counter friction 0.25) or 0.68 N (0.15); tips at 2.26 N on the pocket; front lifts at 1.79 N on the lip; slides on a file-axis pull at 1.36 N (0.25) or 0.90 N (0.15)
+  E 2400 MPa, cam friction 0.2: open 29.8 N.mm = 0.54 N at the pocket | close 59.7 N.mm = 0.77 N lift on the lip | pink pull: tray starts to move at 1.06 N, lets go at 1.19 N | rotary push lets go at 1.66 N | final push needed: closing 0.0, opening 0.0 N.mm
+  E 3000 MPa, cam friction 0.3: open 35.4 N.mm = 0.64 N at the pocket | close 75.1 N.mm = 0.96 N lift on the lip | pink pull: tray starts to move at 1.30 N, lets go at 1.50 N | rotary push lets go at 2.09 N | final push needed: closing 0.0, opening 0.0 N.mm
+  E 3500 MPa, cam friction 0.35: open 40.1 N.mm = 0.72 N at the pocket | close 88.1 N.mm = 1.13 N lift on the lip | pink pull: tray starts to move at 1.50 N, lets go at 1.76 N | rotary push lets go at 2.46 N | final push needed: closing 0.0, opening 0.0 N.mm
+
+one-factor range over cases above with the Standard cheek (min .. max):
+  pull to open, N: 0.36 .. 0.83
+  lift to close, N: 0.64 .. 1.18
+  pink pull, tray starts to move, N: 0.87 .. 1.58
+  pink pull, tray lets go, N: 1.00 .. 1.83
+  rotary push, tray lets go, N: 1.40 .. 2.56
+  final push closing, N.mm: 0.00 .. 6.26
+  final push opening, N.mm: 0.00 .. 4.49
+  smallest front-lift limit 1.61 N -> one-factor ratio limit/lift = 1.36
+nominal beam strain %: closed rest 0.087, open rest 0.223, crest 0.307
+Combined cases at hanging pin position. Columns N: open, close, pink start, outer pink start, pink release, rotary start, rotary release
+Standard nominal centered [0.611 0.918 1.243 1.063 1.438 1.739 2.012]
+cases 1152 min [0.251 0.488 0.672 0.574 0.764 0.94  1.069] max [1.136 1.559 2.191 1.873 2.442 3.065 3.415]
+lowest ideal lift margin 1.359 max rearward reaction required to avoid forward slide at mu=.15, N 0.412
+Light nominal centered [0.536 0.843 1.125 0.962 1.32  1.573 1.846]
+cases 1152 min [0.213 0.451 0.614 0.525 0.706 0.858 0.988] max [1.04  1.462 2.038 1.742 2.289 2.851 3.202]
+lowest ideal lift margin 1.45 max rearward reaction required to avoid forward slide at mu=.15, N 0.316
+Firm nominal centered [0.649 0.956 1.302 1.114 1.497 1.822 2.094]
+cases 1152 min [0.269 0.507 0.701 0.599 0.793 0.981 1.11 ] max [1.184 1.608 2.267 1.939 2.518 3.172 3.522]
+lowest ideal lift margin 1.318 max rearward reaction required to avoid forward slide at mu=.15, N 0.46
+Bayonet pull-out sensitivity. Standard, centered tray, 30 g contents. Same columns.
+0 [0.611 0.918 1.243 1.063 1.438 1.739 2.012]
+0.15 [0.583 0.89  1.199 1.025 1.394 1.677 1.95 ]
+0.25 [0.564 0.871 1.169 1.    1.364 1.635 1.908]
+0.4 [0.536 0.843 1.125 0.962 1.32  1.573 1.846]
+Single spring upper estimate with 1.99 mm deflection at 3.5 GPa 1.7382028125000004 N

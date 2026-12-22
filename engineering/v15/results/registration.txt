@@ -1,0 +1,17 @@
+10-Tray: watertight, 1 body, extents [135.  127.8  55.4], file vs rebuilt CAD 0.0000 mm3
+11-Dock: watertight, 1 body, extents [141.92 114.45 145.6 ], file vs rebuilt CAD 0.0000 mm3
+12-Cheek-Standard: watertight, 1 body, extents [137.61  97.45  10.  ], file vs rebuilt CAD -0.0000 mm3
+12-Cheek-Light: watertight, 1 body, extents [137.61  97.45  10.  ], file vs rebuilt CAD -0.0000 mm3
+12-Cheek-Firm: watertight, 1 body, extents [137.61  97.45  10.  ], file vs rebuilt CAD -0.0000 mm3
+dock^cheek overlap 0.0000 | housing 145.6 W x 114.4 D x 141.9 H, pivot 60.07 above counter
+angle,offset 0.0 0.0 0.0 max hit 0.0 min gap 1.861
+angle,offset 0.0 0.2 0.0 max hit 0.0 min gap 1.817
+angle,offset 0.0 -0.2 0.0 max hit 0.0 min gap 1.904
+angle,offset 0.0 0.0 0.2 max hit 0.0 min gap 1.771
+angle,offset 0.0 0.0 -0.2 max hit 0.0 min gap 1.951
+angle,offset 0.2 0.0 0.0 max hit 0.0 min gap 1.861
+angle,offset 0.2 0.2 0.0 max hit 0.0 min gap 1.817
+angle,offset 0.2 -0.2 0.0 max hit 0.0 min gap 1.904
+angle,offset 0.2 0.0 0.2 max hit 0.0 min gap 1.771
+angle,offset 0.2 0.0 -0.2 max hit 0.0 min gap 1.951
+angle,offset -0.12 0.0 0.0 max hit 0.0 min gap 1.861

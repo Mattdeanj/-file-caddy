@@ -1,0 +1,20 @@
+print/10-Tray.3mf identical bytes to V14
+Standard max vertex deviation on plate 0.0
+Light max vertex deviation on plate 0.0
+Firm max vertex deviation on plate 0.0
+10 depths 51.5, 40 rib crests, 39.5 span, 18.1 opposed gap, 45 degree catches
+If 48 follows arc, chord 46.376295730812416
+straight flat width 0 compression 0 rim offset -4.245, upper crest below center 4.755, file at center 16.255
+arc flat width 0 compression 0 rim offset 1.500, upper crest below center 10.500, file at center 22.000
+straight flat width 0 compression 1 rim offset -5.245, upper crest below center 3.755, file at center 15.255
+arc flat width 0 compression 1 rim offset 0.500, upper crest below center 9.500, file at center 21.000
+straight flat width 3 compression 0 rim offset -7.199, upper crest below center 1.801, file at center 13.301
+arc flat width 3 compression 0 rim offset -1.453, upper crest below center 7.547, file at center 19.047
+straight flat width 3 compression 1 rim offset -8.199, upper crest below center 0.801, file at center 12.301
+arc flat width 3 compression 1 rim offset -2.453, upper crest below center 6.547, file at center 18.047
+straight flat width 5 compression 0 rim offset -9.168, upper crest below center -0.168, file at center 11.332
+arc flat width 5 compression 0 rim offset -3.422, upper crest below center 5.578, file at center 17.078
+straight flat width 5 compression 1 rim offset -10.168, upper crest below center -1.168, file at center 10.332
+arc flat width 5 compression 1 rim offset -4.422, upper crest below center 4.578, file at center 16.078
+straight 60 upright axes, max projection 16.175010227141875 min tip depth reserve 4.147151265464068
+arc 60 upright axes, max projection 21.516930698180495 min tip depth reserve 8.39737600278961
